@@ -1,0 +1,141 @@
+{
+  "errors": [],
+  "records": [
+    {
+      "phase": 0,
+      "frame": 65,
+      "reps": 80,
+      "different": 0,
+      "peak": 0,
+      "first": [],
+      "context": {
+        "ctx": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "gpu": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "same": true,
+        "serial": 1797645701514.3,
+        "losses": 0,
+        "width": 622,
+        "height": 515,
+        "dpr": 1,
+        "rendererRatio": 1,
+        "aa": true,
+        "shadows": true,
+        "shadowType": 2
+      }
+    },
+    {
+      "phase": 1,
+      "frame": 65,
+      "reps": 80,
+      "different": 3,
+      "peak": 25,
+      "first": [
+        {
+          "callback": 33,
+          "x": 350,
+          "y": 114,
+          "from": [
+            125,
+            81,
+            63,
+            255
+          ],
+          "to": [
+            100,
+            71,
+            63,
+            255
+          ]
+        },
+        {
+          "callback": 54,
+          "x": 350,
+          "y": 114,
+          "from": [
+            125,
+            81,
+            63,
+            255
+          ],
+          "to": [
+            100,
+            71,
+            63,
+            255
+          ]
+        },
+        {
+          "callback": 59,
+          "x": 350,
+          "y": 114,
+          "from": [
+            125,
+            81,
+            63,
+            255
+          ],
+          "to": [
+            100,
+            71,
+            63,
+            255
+          ]
+        }
+      ],
+      "context": {
+        "ctx": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "gpu": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "same": true,
+        "serial": 1797645701514.3,
+        "losses": 0,
+        "width": 622,
+        "height": 515,
+        "dpr": 1,
+        "rendererRatio": 1,
+        "aa": true,
+        "shadows": true,
+        "shadowType": 2
+      }
+    },
+    {
+      "phase": 2,
+      "frame": 65,
+      "reps": 80,
+      "different": 1,
+      "peak": 25,
+      "first": [
+        {
+          "callback": 1,
+          "x": 350,
+          "y": 114,
+          "from": [
+            125,
+            81,
+            63,
+            255
+          ],
+          "to": [
+            100,
+            71,
+            63,
+            255
+          ]
+        }
+      ],
+      "context": {
+        "ctx": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "gpu": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "same": true,
+        "serial": 1797645701514.3,
+        "losses": 0,
+        "width": 622,
+        "height": 515,
+        "dpr": 1,
+        "rendererRatio": 1,
+        "aa": true,
+        "shadows": true,
+        "shadowType": 2
+      }
+    }
+  ]
+}

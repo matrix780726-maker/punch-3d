@@ -1,0 +1,155 @@
+{
+  "browser": "159.0.8154.108",
+  "versions": [
+    {
+      "v": "06",
+      "phase": 0,
+      "sha": "c9b90190f8bdb73754b0f3dd5f31e24cc8718a9da3bd90c5dfaecd5d8111c582",
+      "errors": [],
+      "captures": [
+        {
+          "file": "unmodified-06-0-1.png",
+          "count": "1 / 73",
+          "sha": "2b1d4cb02b16cb37ffa4ecf427989356bb5cba6b3a5f7896e85bb487e92f549c",
+          "bytes": 42706
+        },
+        {
+          "file": "unmodified-06-0-33.png",
+          "count": "33 / 73",
+          "sha": "ca38bcab2d7082b3725b5e80f77a99a08b1cd0096be91b5c042e1f94e066b445",
+          "bytes": 45268
+        }
+      ],
+      "pause": {
+        "a": "35 / 73",
+        "z": "35 / 73",
+        "stopped": true
+      }
+    },
+    {
+      "v": "06",
+      "phase": 1,
+      "sha": "93f48036d8a2a81a910bd4d69bb5485c94cce88a0c62c154f863787133998127",
+      "errors": [],
+      "captures": [
+        {
+          "file": "unmodified-06-1-1.png",
+          "count": "1 / 73",
+          "sha": "2b1d4cb02b16cb37ffa4ecf427989356bb5cba6b3a5f7896e85bb487e92f549c",
+          "bytes": 42706
+        },
+        {
+          "file": "unmodified-06-1-33.png",
+          "count": "33 / 73",
+          "sha": "ca38bcab2d7082b3725b5e80f77a99a08b1cd0096be91b5c042e1f94e066b445",
+          "bytes": 45268
+        }
+      ],
+      "pause": {
+        "a": "38 / 73",
+        "z": "38 / 73",
+        "stopped": true
+      }
+    },
+    {
+      "v": "06",
+      "phase": 2,
+      "sha": "5be3dc5e8e026848f68e875042f3b129ae5b9f069390960de8d8f01515aea0fb",
+      "errors": [],
+      "captures": [
+        {
+          "file": "unmodified-06-2-1.png",
+          "count": "1 / 73",
+          "sha": "2b1d4cb02b16cb37ffa4ecf427989356bb5cba6b3a5f7896e85bb487e92f549c",
+          "bytes": 42706
+        },
+        {
+          "file": "unmodified-06-2-33.png",
+          "count": "33 / 73",
+          "sha": "ca38bcab2d7082b3725b5e80f77a99a08b1cd0096be91b5c042e1f94e066b445",
+          "bytes": 45268
+        }
+      ],
+      "pause": {
+        "a": "35 / 73",
+        "z": "35 / 73",
+        "stopped": true
+      }
+    },
+    {
+      "v": "09",
+      "phase": 0,
+      "sha": "81d5d932aaeeee4d6d1b727623b986456c15f87ac3b84fef4e839304d1aae7a1",
+      "errors": [],
+      "captures": [
+        {
+          "file": "unmodified-09-0-1.png",
+          "count": "1 / 73",
+          "sha": "237c2358a236425c1f9b549a8ed07a51982a6ae38ee82d9319202773b6496704",
+          "bytes": 327657
+        },
+        {
+          "file": "unmodified-09-0-33.png",
+          "count": "33 / 73",
+          "sha": "37205a386029f592c47c481edfacb4a8c0027d4f2352b880b812bc319f2440fc",
+          "bytes": 328135
+        }
+      ],
+      "pause": {
+        "a": "44 / 73",
+        "z": "44 / 73",
+        "stopped": true
+      }
+    },
+    {
+      "v": "09",
+      "phase": 1,
+      "sha": "a9b32d18e2cb4bbf33f9726974beb1d8ea1761aea43322f25c66ea90e7b2c5e0",
+      "errors": [],
+      "captures": [
+        {
+          "file": "unmodified-09-1-1.png",
+          "count": "1 / 73",
+          "sha": "237c2358a236425c1f9b549a8ed07a51982a6ae38ee82d9319202773b6496704",
+          "bytes": 327657
+        },
+        {
+          "file": "unmodified-09-1-33.png",
+          "count": "33 / 73",
+          "sha": "37205a386029f592c47c481edfacb4a8c0027d4f2352b880b812bc319f2440fc",
+          "bytes": 328135
+        }
+      ],
+      "pause": {
+        "a": "34 / 73",
+        "z": "34 / 73",
+        "stopped": true
+      }
+    },
+    {
+      "v": "09",
+      "phase": 2,
+      "sha": "f58f24d65597e8ca6f63e3952186a07dee456772810944a842a549825cac94e6",
+      "errors": [],
+      "captures": [
+        {
+          "file": "unmodified-09-2-1.png",
+          "count": "1 / 73",
+          "sha": "237c2358a236425c1f9b549a8ed07a51982a6ae38ee82d9319202773b6496704",
+          "bytes": 327657
+        },
+        {
+          "file": "unmodified-09-2-33.png",
+          "count": "33 / 73",
+          "sha": "37205a386029f592c47c481edfacb4a8c0027d4f2352b880b812bc319f2440fc",
+          "bytes": 328135
+        }
+      ],
+      "pause": {
+        "a": "34 / 73",
+        "z": "34 / 73",
+        "stopped": true
+      }
+    }
+  ]
+}

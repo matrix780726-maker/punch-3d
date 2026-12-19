@@ -1,0 +1,32 @@
+[
+  {
+    "path": "demo.jpg",
+    "old": "8ca03f38241266cfc779f431479d2a4116cddac470bd6f3f1317ef52640b0779",
+    "new": "8ca03f38241266cfc779f431479d2a4116cddac470bd6f3f1317ef52640b0779",
+    "bytes": 282386
+  },
+  {
+    "path": "demo.mp4",
+    "old": "89680cfc69e7b8c09d89443c17a03d685b7c01a63334e8db7429e6ccc8b276f9",
+    "new": "89680cfc69e7b8c09d89443c17a03d685b7c01a63334e8db7429e6ccc8b276f9",
+    "bytes": 4173243
+  },
+  {
+    "path": "ring.jpg",
+    "old": "e75b2e993ab786449c18a1c554759e6f2315e5f2766900a700904582a52829ca",
+    "new": "e75b2e993ab786449c18a1c554759e6f2315e5f2766900a700904582a52829ca",
+    "bytes": 189899
+  },
+  {
+    "path": "index.html",
+    "old": "b66fa6d378109a8e2692da8dae9601e3d1a74b83f729b6da30c674051ede019f",
+    "new": "050981a0b6f9a28dfba42b02249a569706d8e3d3a97fabfc0b138c893b4aad5c",
+    "bytes": 4108649
+  },
+  {
+    "path": "standalone.html",
+    "old": "ba89de2bf0f84a5cd8b2aac4da71c41553861449d315e7c8301196eaa15ac20e",
+    "new": "d2016c8b28253f6406467206f7334576355d38c8f76f81ec63e4f937b87592f9",
+    "bytes": 10049440
+  }
+]

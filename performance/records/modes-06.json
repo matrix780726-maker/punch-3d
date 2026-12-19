@@ -1,0 +1,755 @@
+{
+  "v": "06",
+  "errors": [],
+  "records": [
+    {
+      "phase": 0,
+      "training": [
+        {
+          "attack": 0,
+          "button": "slipR",
+          "mode": 0,
+          "play": "try",
+          "speed": 1,
+          "view": "side",
+          "hit": -1,
+          "minD": 0.08985875818375484,
+          "rt": 1.800000000000001,
+          "clock": 2.999999999999997,
+          "score": 0,
+          "round": 0,
+          "elapsed": 0,
+          "reported": true,
+          "decision": "회피 성공 · 오른쪽으로 슬립 · 9cm",
+          "beat": -1,
+          "source": [
+            "slip",
+            1,
+            0.8000000000000002
+          ],
+          "visibility": [
+            true,
+            true
+          ]
+        },
+        {
+          "attack": 0,
+          "button": "slipL",
+          "mode": 0,
+          "play": "try",
+          "speed": 1,
+          "view": "side",
+          "hit": -1,
+          "minD": 0.048028781896379116,
+          "rt": 1.800000000000001,
+          "clock": 4.799999999999991,
+          "score": 0,
+          "round": 0,
+          "elapsed": 0,
+          "reported": true,
+          "decision": "다른 방향 · 오른쪽 슬립",
+          "beat": -1,
+          "source": [
+            "slip",
+            -1,
+            0.8000000000000002
+          ],
+          "visibility": [
+            true,
+            true
+          ]
+        },
+        {
+          "attack": 4,
+          "button": "weave",
+          "mode": 4,
+          "play": "try",
+          "speed": 1,
+          "view": "side",
+          "hit": -1,
+          "minD": 0.1516457548839777,
+          "rt": 1.800000000000001,
+          "clock": 6.5999999999999845,
+          "score": 0,
+          "round": 0,
+          "elapsed": 0,
+          "reported": true,
+          "decision": "회피 성공 · 위빙 · 15cm",
+          "beat": -1,
+          "source": [
+            "weave",
+            1,
+            0.8000000000000002
+          ],
+          "visibility": [
+            true,
+            true
+          ]
+        },
+        {
+          "attack": 0,
+          "button": null,
+          "mode": 0,
+          "play": "try",
+          "speed": 1,
+          "view": "side",
+          "hit": 1.1500000000000004,
+          "minD": -0.1185858870712228,
+          "rt": 1.800000000000001,
+          "clock": 8.399999999999984,
+          "score": 0,
+          "round": 0,
+          "elapsed": 0,
+          "reported": true,
+          "decision": "입력 없음 · 잽",
+          "beat": -1,
+          "source": null,
+          "visibility": [
+            true,
+            true
+          ]
+        }
+      ],
+      "beats": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          750
+        ],
+        [
+          2,
+          1500
+        ],
+        [
+          3,
+          2250
+        ],
+        [
+          4,
+          3000
+        ],
+        [
+          5,
+          3750
+        ],
+        [
+          6,
+          4500
+        ],
+        [
+          7,
+          5250
+        ],
+        [
+          8,
+          6000
+        ],
+        [
+          9,
+          6750
+        ],
+        [
+          10,
+          7500
+        ],
+        [
+          11,
+          8250
+        ],
+        [
+          12,
+          9000
+        ],
+        [
+          13,
+          9750
+        ],
+        [
+          14,
+          10500
+        ],
+        [
+          15,
+          11250
+        ],
+        [
+          16,
+          12000
+        ],
+        [
+          17,
+          12750
+        ],
+        [
+          18,
+          13500
+        ],
+        [
+          19,
+          14250
+        ]
+      ],
+      "challenge": [
+        {
+          "mode": 0,
+          "play": "try",
+          "speed": 1,
+          "view": "side",
+          "hit": -1,
+          "minD": 0.09616847620699177,
+          "rt": 2.09,
+          "clock": 10.400000000000013,
+          "score": 1,
+          "round": 0,
+          "elapsed": 2,
+          "reported": true,
+          "decision": "회피 성공 · 오른쪽으로 슬립 · 10cm",
+          "beat": 2,
+          "source": [
+            "slip",
+            1,
+            0.8500000000000001
+          ],
+          "visibility": [
+            true,
+            true
+          ]
+        },
+        {
+          "mode": 0,
+          "play": "try",
+          "speed": 1,
+          "view": "side",
+          "hit": -1,
+          "minD": 0.048261741867303046,
+          "rt": 2.09,
+          "clock": 13.400000000000055,
+          "score": 1,
+          "round": 1,
+          "elapsed": 5,
+          "reported": true,
+          "decision": "다른 방향 · 오른쪽 슬립",
+          "beat": 6,
+          "source": [
+            "slip",
+            -1,
+            0.8499999999999999
+          ],
+          "visibility": [
+            true,
+            true
+          ]
+        },
+        {
+          "mode": 0,
+          "play": "try",
+          "speed": 1,
+          "view": "side",
+          "hit": 1.1500000000000001,
+          "minD": -0.12436292559721093,
+          "rt": 2.09,
+          "clock": 16.400000000000098,
+          "score": 1,
+          "round": 2,
+          "elapsed": 8,
+          "reported": true,
+          "decision": "입력 없음 · 잽",
+          "beat": 10,
+          "source": null,
+          "visibility": [
+            true,
+            true
+          ]
+        },
+        {
+          "mode": 0,
+          "play": "try",
+          "speed": 1,
+          "view": "side",
+          "hit": -1,
+          "minD": 0.09868722291778288,
+          "rt": 2.09,
+          "clock": 19.40000000000014,
+          "score": 2,
+          "round": 3,
+          "elapsed": 11,
+          "reported": true,
+          "decision": "회피 성공 · 오른쪽으로 슬립 · 10cm",
+          "beat": 14,
+          "source": [
+            "slip",
+            1,
+            0.8500000000000003
+          ],
+          "visibility": [
+            true,
+            true
+          ]
+        },
+        {
+          "mode": 0,
+          "play": "try",
+          "speed": 1,
+          "view": "side",
+          "hit": -1,
+          "minD": 0.10727994109071638,
+          "rt": 2.09,
+          "clock": 22.400000000000183,
+          "score": 3,
+          "round": 4,
+          "elapsed": 14,
+          "reported": true,
+          "decision": "회피 성공 · 오른쪽으로 슬립 · 11cm",
+          "beat": 18,
+          "source": [
+            "slip",
+            1,
+            0.8500000000000003
+          ],
+          "visibility": [
+            true,
+            true
+          ]
+        }
+      ],
+      "pauses": [
+        {
+          "held": true,
+          "steady": true,
+          "continued": true,
+          "offset": 0
+        },
+        {
+          "held": true,
+          "steady": true,
+          "continued": true,
+          "offset": 7.55
+        }
+      ],
+      "touch": [],
+      "state0": {
+        "ctx": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "gpu": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "same": true,
+        "serial": 1797645251873.7,
+        "losses": 0,
+        "width": 940,
+        "height": 346,
+        "dpr": 1,
+        "rendererRatio": 1,
+        "aa": true,
+        "shadows": true,
+        "shadowType": 2
+      },
+      "freeDraws": 144,
+      "beforeStart": {
+        "paused": true,
+        "button": "도전 시작",
+        "instruction": "1이 켜진 동안 오른쪽 슬립을 누르세요.\n2에 잽이 도착해요.　 /　 80 BPM"
+      },
+      "challengeDraws": 301,
+      "outcome": {
+        "score": 3,
+        "elapsed": 15,
+        "beat": 19,
+        "finished": true,
+        "paused": true,
+        "text": "3 / 5 성공",
+        "round": 4
+      },
+      "state1": {
+        "ctx": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "gpu": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "same": true,
+        "serial": 1797645251873.7,
+        "losses": 0,
+        "width": 940,
+        "height": 346,
+        "dpr": 1,
+        "rendererRatio": 1,
+        "aa": true,
+        "shadows": true,
+        "shadowType": 2
+      }
+    },
+    {
+      "phase": 2,
+      "training": [
+        {
+          "attack": 0,
+          "button": "slipR",
+          "mode": 0,
+          "play": "try",
+          "speed": 1,
+          "view": "side",
+          "hit": -1,
+          "minD": 0.08985875818375484,
+          "rt": 1.800000000000001,
+          "clock": 2.999999999999997,
+          "score": 0,
+          "round": 0,
+          "elapsed": 0,
+          "reported": true,
+          "decision": "회피 성공 · 오른쪽으로 슬립 · 9cm",
+          "beat": -1,
+          "source": [
+            "slip",
+            1,
+            0.8000000000000002
+          ],
+          "visibility": [
+            true,
+            true
+          ]
+        },
+        {
+          "attack": 0,
+          "button": "slipL",
+          "mode": 0,
+          "play": "try",
+          "speed": 1,
+          "view": "side",
+          "hit": -1,
+          "minD": 0.048028781896379116,
+          "rt": 1.800000000000001,
+          "clock": 4.799999999999991,
+          "score": 0,
+          "round": 0,
+          "elapsed": 0,
+          "reported": true,
+          "decision": "다른 방향 · 오른쪽 슬립",
+          "beat": -1,
+          "source": [
+            "slip",
+            -1,
+            0.8000000000000002
+          ],
+          "visibility": [
+            true,
+            true
+          ]
+        },
+        {
+          "attack": 4,
+          "button": "weave",
+          "mode": 4,
+          "play": "try",
+          "speed": 1,
+          "view": "side",
+          "hit": -1,
+          "minD": 0.1516457548839777,
+          "rt": 1.800000000000001,
+          "clock": 6.5999999999999845,
+          "score": 0,
+          "round": 0,
+          "elapsed": 0,
+          "reported": true,
+          "decision": "회피 성공 · 위빙 · 15cm",
+          "beat": -1,
+          "source": [
+            "weave",
+            1,
+            0.8000000000000002
+          ],
+          "visibility": [
+            true,
+            true
+          ]
+        },
+        {
+          "attack": 0,
+          "button": null,
+          "mode": 0,
+          "play": "try",
+          "speed": 1,
+          "view": "side",
+          "hit": 1.1500000000000004,
+          "minD": -0.1185858870712228,
+          "rt": 1.800000000000001,
+          "clock": 8.399999999999984,
+          "score": 0,
+          "round": 0,
+          "elapsed": 0,
+          "reported": true,
+          "decision": "입력 없음 · 잽",
+          "beat": -1,
+          "source": null,
+          "visibility": [
+            true,
+            true
+          ]
+        }
+      ],
+      "beats": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          750
+        ],
+        [
+          2,
+          1500
+        ],
+        [
+          3,
+          2250
+        ],
+        [
+          4,
+          3000
+        ],
+        [
+          5,
+          3750
+        ],
+        [
+          6,
+          4500
+        ],
+        [
+          7,
+          5250
+        ],
+        [
+          8,
+          6000
+        ],
+        [
+          9,
+          6750
+        ],
+        [
+          10,
+          7500
+        ],
+        [
+          11,
+          8250
+        ],
+        [
+          12,
+          9000
+        ],
+        [
+          13,
+          9750
+        ],
+        [
+          14,
+          10500
+        ],
+        [
+          15,
+          11250
+        ],
+        [
+          16,
+          12000
+        ],
+        [
+          17,
+          12750
+        ],
+        [
+          18,
+          13500
+        ],
+        [
+          19,
+          14250
+        ]
+      ],
+      "challenge": [
+        {
+          "mode": 0,
+          "play": "try",
+          "speed": 1,
+          "view": "side",
+          "hit": -1,
+          "minD": 0.09616847620699177,
+          "rt": 2.09,
+          "clock": 10.400000000000013,
+          "score": 1,
+          "round": 0,
+          "elapsed": 2,
+          "reported": true,
+          "decision": "회피 성공 · 오른쪽으로 슬립 · 10cm",
+          "beat": 2,
+          "source": [
+            "slip",
+            1,
+            0.8500000000000001
+          ],
+          "visibility": [
+            true,
+            true
+          ]
+        },
+        {
+          "mode": 0,
+          "play": "try",
+          "speed": 1,
+          "view": "side",
+          "hit": -1,
+          "minD": 0.048261741867303046,
+          "rt": 2.09,
+          "clock": 13.400000000000055,
+          "score": 1,
+          "round": 1,
+          "elapsed": 5,
+          "reported": true,
+          "decision": "다른 방향 · 오른쪽 슬립",
+          "beat": 6,
+          "source": [
+            "slip",
+            -1,
+            0.8499999999999999
+          ],
+          "visibility": [
+            true,
+            true
+          ]
+        },
+        {
+          "mode": 0,
+          "play": "try",
+          "speed": 1,
+          "view": "side",
+          "hit": 1.1500000000000001,
+          "minD": -0.12436292559721093,
+          "rt": 2.09,
+          "clock": 16.400000000000098,
+          "score": 1,
+          "round": 2,
+          "elapsed": 8,
+          "reported": true,
+          "decision": "입력 없음 · 잽",
+          "beat": 10,
+          "source": null,
+          "visibility": [
+            true,
+            true
+          ]
+        },
+        {
+          "mode": 0,
+          "play": "try",
+          "speed": 1,
+          "view": "side",
+          "hit": -1,
+          "minD": 0.09868722291778288,
+          "rt": 2.09,
+          "clock": 19.40000000000014,
+          "score": 2,
+          "round": 3,
+          "elapsed": 11,
+          "reported": true,
+          "decision": "회피 성공 · 오른쪽으로 슬립 · 10cm",
+          "beat": 14,
+          "source": [
+            "slip",
+            1,
+            0.8500000000000003
+          ],
+          "visibility": [
+            true,
+            true
+          ]
+        },
+        {
+          "mode": 0,
+          "play": "try",
+          "speed": 1,
+          "view": "side",
+          "hit": -1,
+          "minD": 0.10727994109071638,
+          "rt": 2.09,
+          "clock": 22.400000000000183,
+          "score": 3,
+          "round": 4,
+          "elapsed": 14,
+          "reported": true,
+          "decision": "회피 성공 · 오른쪽으로 슬립 · 11cm",
+          "beat": 18,
+          "source": [
+            "slip",
+            1,
+            0.8500000000000003
+          ],
+          "visibility": [
+            true,
+            true
+          ]
+        }
+      ],
+      "pauses": [
+        {
+          "held": true,
+          "steady": true,
+          "continued": true,
+          "offset": 0
+        },
+        {
+          "held": true,
+          "steady": true,
+          "continued": true,
+          "offset": 7.55
+        }
+      ],
+      "touch": [],
+      "state0": {
+        "ctx": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "gpu": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "same": true,
+        "serial": 1797645251873.7,
+        "losses": 0,
+        "width": 940,
+        "height": 346,
+        "dpr": 1,
+        "rendererRatio": 1,
+        "aa": true,
+        "shadows": true,
+        "shadowType": 2
+      },
+      "freeDraws": 144,
+      "beforeStart": {
+        "paused": true,
+        "button": "도전 시작",
+        "instruction": "1이 켜진 동안 오른쪽 슬립을 누르세요.\n2에 잽이 도착해요.　 /　 80 BPM"
+      },
+      "challengeDraws": 301,
+      "outcome": {
+        "score": 3,
+        "elapsed": 15,
+        "beat": 19,
+        "finished": true,
+        "paused": true,
+        "text": "3 / 5 성공",
+        "round": 4
+      },
+      "state1": {
+        "ctx": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "gpu": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "same": true,
+        "serial": 1797645251873.7,
+        "losses": 0,
+        "width": 940,
+        "height": 346,
+        "dpr": 1,
+        "rendererRatio": 1,
+        "aa": true,
+        "shadows": true,
+        "shadowType": 2
+      }
+    }
+  ],
+  "version": "159.0.8154.108",
+  "equal": true,
+  "complete": true
+}

@@ -6,6 +6,12 @@
 
 ![링 위의 두 선수](ring.jpg)
 
+## 동작 분석
+
+[최적화한 동작 분석 바로 열기](https://punch-3d-ring.daintydecor128.chatgpt.site/#study) · [v06 및 v09의 전체 측정표](performance/README.md) · [화면 비교](performance/verification.html) · [수정한 오프라인판](performance/Punch3D_v09_optimized.html)
+
+자동 재생에서 같은 자세를 거듭 그리지 않고 숨은 선수의 머리 위치를 따로 계산합니다. 기존 v09는 offline 폴더에 그대로 보존했습니다. 동작 분석에 대한 v06 계산 시험에서 8.24배가 측정됐습니다. 실제 경기 프레임 속도와 구분해 주세요.
+
 ## 첫 카운터
 
 파란 글러브가 내 선수입니다. 선수가 거리를 맞추는 동안 상대를 보세요. 표시가 초록 구간에 들어오면 링을 한 번 누릅니다. 타이밍과 거리가 맞으면 공격을 흘린 뒤 시간이 느려지면서 카운터가 이어집니다.
@@ -27,4 +33,4 @@
 - 오프라인에서는 [Punch3D_v09.html](offline/Punch3D_v09.html)을 Chrome으로 엽니다. [시연 모음](offline/index.html)은 같은 폴더에 있는 파일도 사용합니다.
 - [SHA256SUMS.txt](SHA256SUMS.txt)로 보관 파일의 무결성을 검사할 수 있습니다.
 
-이 자료는 기존 v09의 독립 보관본입니다. 개인 사진은 들어 있지 않습니다. 웹판의 접근 제한은 내려받은 사본에 적용되지 않습니다. 웹판의 이용 조건과 제3자 자료별 권리 표기는 원본에 유지했습니다. [Three.js](https://threejs.org/) · [MetaHuman 이용 안내](https://www.metahuman.com/license)
+기존 v09와 분석 개선 사본을 함께 보관합니다. 개인 사진은 들어 있지 않습니다. 웹판의 접근 제한은 내려받은 사본에 적용되지 않습니다. 웹판의 이용 조건과 제3자 자료별 권리 표기는 원본에 유지했습니다. [Three.js](https://threejs.org/) · [MetaHuman 이용 안내](https://www.metahuman.com/license)

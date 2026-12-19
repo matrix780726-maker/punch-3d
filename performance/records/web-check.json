@@ -1,0 +1,55 @@
+{
+  "browser": "159.0.8154.108",
+  "versions": [
+    {
+      "v": "09",
+      "phase": "index.html",
+      "sha": "050981a0b6f9a28dfba42b02249a569706d8e3d3a97fabfc0b138c893b4aad5c",
+      "errors": [],
+      "captures": [
+        {
+          "file": "web-unmodified-09-index.html-1.png",
+          "count": "1 / 73",
+          "sha": "237c2358a236425c1f9b549a8ed07a51982a6ae38ee82d9319202773b6496704",
+          "bytes": 327657
+        },
+        {
+          "file": "web-unmodified-09-index.html-33.png",
+          "count": "33 / 73",
+          "sha": "37205a386029f592c47c481edfacb4a8c0027d4f2352b880b812bc319f2440fc",
+          "bytes": 328135
+        }
+      ],
+      "pause": {
+        "a": "37 / 73",
+        "z": "37 / 73",
+        "stopped": true
+      }
+    },
+    {
+      "v": "09",
+      "phase": "standalone.html",
+      "sha": "d2016c8b28253f6406467206f7334576355d38c8f76f81ec63e4f937b87592f9",
+      "errors": [],
+      "captures": [
+        {
+          "file": "web-unmodified-09-standalone.html-1.png",
+          "count": "1 / 73",
+          "sha": "237c2358a236425c1f9b549a8ed07a51982a6ae38ee82d9319202773b6496704",
+          "bytes": 327657
+        },
+        {
+          "file": "web-unmodified-09-standalone.html-33.png",
+          "count": "33 / 73",
+          "sha": "37205a386029f592c47c481edfacb4a8c0027d4f2352b880b812bc319f2440fc",
+          "bytes": 328135
+        }
+      ],
+      "pause": {
+        "a": "34 / 73",
+        "z": "34 / 73",
+        "stopped": true
+      }
+    }
+  ]
+}

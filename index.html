@@ -15,7 +15,7 @@ button[aria-pressed=true]{background:var(--red)}
 button:focus-visible{outline:3px solid #ffd54a;outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
-<meta name="description" content="초록 표시가 들어올 때 링을 한 번 눌러 피하고 반격하세요. 세 라운드 터치 복싱을 휴대폰과 PC에서 무료로 플레이하세요."><meta name="author" content="matrix780726-maker"><meta name="referrer" content="no-referrer"><meta property="og:title" content="펀치 3D · 슬립 카운터"><meta property="og:description" content="링을 한 번 눌러 반격하는 무료 3D 복싱 게임"><meta property="og:type" content="website"><meta property="og:image" content="https://punch-3d-ring.daintydecor128.chatgpt.site/ring.jpg"><meta property="og:image:alt" content="파란 글러브로 상대의 공격을 피하며 반격하는 선수"><meta property="og:url" content="https://punch-3d-ring.daintydecor128.chatgpt.site/"><link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20fill%3D%22%23101825%22%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%2F%3E%3Cpath%20d%3D%22M10%209%2032%2022%2054%209v12L32%2034%2010%2021Z%22%20fill%3D%22%23ff713f%22%2F%3E%3Cpath%20d%3D%22M10%2026%2032%2039%2054%2026v12L32%2051%2010%2038Z%22%20fill%3D%22%23ffad66%22%2F%3E%3C%2Fsvg%3E"><link rel="canonical" href="https://punch-3d-ring.daintydecor128.chatgpt.site/"><style>
+<meta name="description" content="초록 표시가 들어올 때 링을 한 번 눌러 피하고 반격하세요. 접근이 허용된 계정으로 로그인해 휴대폰과 PC에서 세 라운드를 플레이하세요."><meta name="author" content="matrix780726-maker"><meta name="referrer" content="no-referrer"><meta property="og:title" content="펀치 3D · 슬립 카운터"><meta property="og:description" content="한 번 눌러 반격하는 3D 복싱 · 비공개"><meta property="og:type" content="website"><meta property="og:image" content="https://punch-3d-ring.daintydecor128.chatgpt.site/ring.jpg"><meta property="og:image:alt" content="파란 글러브로 상대의 공격을 피하며 반격하는 선수"><meta property="og:url" content="https://punch-3d-ring.daintydecor128.chatgpt.site/"><link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20fill%3D%22%23101825%22%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%2F%3E%3Cpath%20d%3D%22M10%209%2032%2022%2054%209v12L32%2034%2010%2021Z%22%20fill%3D%22%23ff713f%22%2F%3E%3Cpath%20d%3D%22M10%2026%2032%2039%2054%2026v12L32%2051%2010%2038Z%22%20fill%3D%22%23ffad66%22%2F%3E%3C%2Fsvg%3E"><link rel="canonical" href="https://punch-3d-ring.daintydecor128.chatgpt.site/"><style>
 #enter-ring{position:fixed;inset:0;background:radial-gradient(ellipse at 50% 55%,#1d304f,#080e18 68%);z-index:2147483642;display:grid;place-items:center;color:#f3f6ff;text-align:center;padding:24px;font:16px/1.5 system-ui,'Malgun Gothic',sans-serif}
 #enter-ring[hidden]{display:none}
 #fight8 .purl9{margin:13px 0 0;display:flex;gap:3px 14px;align-items:center;justify-content:center;flex-wrap:wrap;padding:8px 0 0;border-top:1px solid #8cacc334;color:#c0cfdb;font-size:14px;line-height:1.5}
@@ -373,14 +373,17 @@ const ease=x=>x<0?0:x>1?1:x*x*(3-2*x);
 const s01=(x,a,b)=>ease((x-a)/(b-a));
 const out={e:new V(),h:new V()},sw=new V(),tmp=new V(),tmp2=new V();
 
-function apply(F,p,hands){
-  const fwd=F.flip?-1:1;
+function positionTrunk06(F,p,fwd){
   F.root.position.set(0,0,(F.flip?D:0)+fwd*p.step);
   F.torso.position.set(0,HIP-p.drop+p.bob,0);
   F.torso.rotation.set(p.rx,p.ry,p.rz);
   F.head.rotation.y=-.79*p.ry;F.head.rotation.z=-.38*p.rz;F.pelvic.position.y=F.torso.position.y;
   F.pelvic.rotation.set(p.rx*.47,p.ry*.57,p.rz*.53);
   F.torso.position.add(new V(0,.125,0).applyQuaternion(F.pelvic.quaternion)).sub(new V(0,.125,0).applyQuaternion(F.torso.quaternion));
+}
+function apply(F,p,hands){
+  const fwd=F.flip?-1:1;
+  positionTrunk06(F,p,fwd);
   for(let j=0;j<2;j++){
     let ext=F.flip&&j===cur.h?p.act:0;
     const {clav,blade,s}=F.girdle[j];
@@ -534,9 +537,13 @@ function markers(on){
 }
 function stagePose(frame){
  rt=(frame-1)*.9/24;clock=rt;
- apply(pl,plP(),plHands);
- if(rt<.8)pl.head.getWorldPosition(H0);
- else {let old=rt;rt=clock=.7875;apply(pl,plP(),plHands);pl.head.getWorldPosition(H0);clock=rt=old}
+ // The hidden player only supplies a target. Use the live pose, never a stale cache.
+ const frameTime=rt;
+ try{
+   if(frameTime>=.8)rt=clock=.7875;
+   positionTrunk06(pl,plP(),1);
+   pl.head.getWorldPosition(H0)
+ }finally{rt=clock=frameTime}
  let p=oppP();apply(op,p,oppHands(p));op.arms.forEach(a=>a.m.emissiveIntensity=0);
  S.updateMatrixWorld(true)
 }
@@ -558,7 +565,13 @@ for(let [id,n] of Object.entries({prev:-1,inc:1,guard:1,reach:33,return:73}))by(
 by('run').onclick=()=>{
  if(spin){stopStudy();return}
  let t=performance.now(),i=+by('seek').value-1;by('run').textContent='정지';
- function tick(now){if(!studying)return;by('seek').value=1+(i+Math.floor((now-t)*.012))%73;showFrame();spin=requestAnimationFrame(tick)}
+ function tick(now){
+   if(!studying)return;
+   // Only coalesce automatic playback. Manual controls always call showFrame().
+   const seekBar=by('seek'), next=1+(i+Math.floor(Math.max(0,now-t)*.012))%73;
+   if(+seekBar.value!==next){seekBar.value=next;showFrame()}
+   spin=requestAnimationFrame(tick)
+ }
  spin=requestAnimationFrame(tick)
 };
 for(let a of [0,-45,45,-90,90,180]){
@@ -862,11 +875,17 @@ mv.querySelectorAll('[data-m]').forEach(b=>b.addEventListener('click',()=>{
   }
  }
  apply=skeleton;
+ const headAtFrame09=new V();
  stagePose=function(n){
    rt=(n-1)*.9/24;clock=rt;
    const t=rt;
-   if(rt>=.8){rt=clock=.7875;apply(pl,plP(),plHands);pl.head.getWorldPosition(H0);rt=clock=t}
-   apply(pl,plP(),plHands);if(t<.8)pl.head.getWorldPosition(H0);
+   // The existing head sampler bypasses limb IK, clothing and skin deformation.
+   try{
+     if(t>=.8)rt=clock=.7875;
+     skeleton(pl,plP(),plHands,H0)
+   }finally{rt=clock=t}
+   // v09 keeps the hidden head at the live time after acquiring the frozen target.
+   if(t>=.8)skeleton(pl,plP(),plHands,headAtFrame09);
    let p=oppP();op.arms.forEach(a=>a.m.emissiveIntensity=0);apply(op,p,oppHands(p));
    S.updateMatrixWorld(true)
  };
@@ -4466,7 +4485,7 @@ raf=requestAnimationFrame(frame);
 }catch(err){console.error(err);by('mask').hidden=false;by('big').textContent='3D 화면을 열지 못했어요';by('desc').textContent='Chrome에서 열거나 잽 시범을 선택하세요.';by('start').textContent='잽 시범 보기';by('start').onclick=()=>selectPage('demo')}
 </script>
 <script>
-(()=>{const notice="<button type=\"button\" data-copy9>주소 복사</button><a href=\"standalone.html\" download=\"Punch3D.html\" data-get9>게임 저장</a><button type=\"button\" data-info9 aria-expanded=\"false\">이용 조건</button><input type=\"url\" readonly aria-label=\"공유할 게임 주소\" hidden><div class=\"term9\" hidden>펀치 3D · 무료 플레이<br>제작 · matrix780726-maker<br>직접 작성한 게임 규칙과 대사, 설명, 자체 구현에 <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ko\" target=\"_blank\" rel=\"noreferrer noopener\">CC BY-NC-SA 4.0</a>을 적용합니다. 제작자와 출처를 표시하고 변경한 점을 알리세요. 비영리로 이용하며 변경본은 같은 조건으로 공유하세요.<br>Three.js는 MIT 라이선스로 사용했습니다. 저작권 고지는 게임 파일에 포함되어 있습니다. 선수의 인물 자료는 <a href=\"https://www.metahuman.com/license\" target=\"_blank\" rel=\"noreferrer noopener\">MetaHuman</a>을 활용했습니다. 제3자 자료는 위 공개 허락에서 제외되며 각 권리자의 조건이 적용됩니다. 인물 모델의 별도 재배포 권한을 제공하지 않습니다.<br>게임의 관절 움직임과 접촉 반응은 화면 연출을 위한 근사값입니다. 실제 부상이나 경기 결과를 예측할 수 없습니다.</div>",online=true,url="https://punch-3d-ring.daintydecor128.chatgpt.site/";
+(()=>{const notice="<button type=\"button\" data-copy9>주소 복사</button><a href=\"standalone.html\" download=\"Punch3D.html\" data-get9>게임 저장</a><button type=\"button\" data-info9 aria-expanded=\"false\">이용 조건</button><input type=\"url\" readonly aria-label=\"공유할 게임 주소\" hidden><div class=\"term9\" hidden>펀치 3D · 비공개<br>웹판은 허용된 계정으로만 열립니다. 주소를 복사해도 권한은 공유되지 않습니다. 저장한 파일은 계정 없이도 열 수 있으니 별도로 보관하세요.<br>제작 · matrix780726-maker<br>직접 작성한 게임 규칙과 대사, 설명, 자체 구현에 <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ko\" target=\"_blank\" rel=\"noreferrer noopener\">CC BY-NC-SA 4.0</a>을 적용합니다. 제작자와 출처를 표시하고 변경한 점을 알리세요. 비영리로 이용하며 변경본은 같은 조건으로 공유하세요.<br>Three.js는 MIT 라이선스로 사용했습니다. 저작권 고지는 게임 파일에 포함되어 있습니다. 선수의 인물 자료는 <a href=\"https://www.metahuman.com/license\" target=\"_blank\" rel=\"noreferrer noopener\">MetaHuman</a>을 활용했습니다. 제3자 자료는 위 공개 허락에서 제외되며 각 권리자의 조건이 적용됩니다. 인물 모델의 별도 재배포 권한을 제공하지 않습니다.<br>게임의 관절 움직임과 접촉 반응은 화면 연출을 위한 근사값입니다. 실제 부상이나 경기 결과를 예측할 수 없습니다.</div>",online=true,url="https://punch-3d-ring.daintydecor128.chatgpt.site/";
 const done=()=>{document.getElementById('enter-ring')?.remove()};
 const panel=document.getElementById('roundMenu8'),tips=document.getElementById('tips8');
 if(!panel||!tips){done();return}

@@ -1,0 +1,36 @@
+{
+  "06": [
+    {
+      "path": "Punch3D_v06.html",
+      "sha256": "c9b90190f8bdb73754b0f3dd5f31e24cc8718a9da3bd90c5dfaecd5d8111c582",
+      "bytes": 3027231
+    },
+    {
+      "path": "Punch3D_v06_step1.html",
+      "sha256": "93f48036d8a2a81a910bd4d69bb5485c94cce88a0c62c154f863787133998127",
+      "bytes": 3027399
+    },
+    {
+      "path": "Punch3D_v06_optimized.html",
+      "sha256": "5be3dc5e8e026848f68e875042f3b129ae5b9f069390960de8d8f01515aea0fb",
+      "bytes": 3027541
+    }
+  ],
+  "09": [
+    {
+      "path": "Punch3D_v09.html",
+      "sha256": "81d5d932aaeeee4d6d1b727623b986456c15f87ac3b84fef4e839304d1aae7a1",
+      "bytes": 10042281
+    },
+    {
+      "path": "Punch3D_v09_step1.html",
+      "sha256": "a9b32d18e2cb4bbf33f9726974beb1d8ea1761aea43322f25c66ea90e7b2c5e0",
+      "bytes": 10042449
+    },
+    {
+      "path": "Punch3D_v09_optimized.html",
+      "sha256": "f58f24d65597e8ca6f63e3952186a07dee456772810944a842a549825cac94e6",
+      "bytes": 10042778
+    }
+  ]
+}
