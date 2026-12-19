@@ -1,0 +1,2796 @@
+{
+  "game": "Punch 3D v09",
+  "original": {
+    "Punch3D_v06.html": "c9b90190f8bdb73754b0f3dd5f31e24cc8718a9da3bd90c5dfaecd5d8111c582",
+    "Punch3D_v07.html": "633839c24b8650a37322603fa3ee8eca959134ef8b3a3f833623343dd3ff8b6c",
+    "Punch3D_v08.html": "1eedd9ddcd73f298febabe8d81a09034a3aec131928caae4bd2181ed34483178",
+    "Punch3D_v09.html": "81d5d932aaeeee4d6d1b727623b986456c15f87ac3b84fef4e839304d1aae7a1"
+  },
+  "distribution": {
+    "standaloneHtml": true,
+    "externalRequests": 0,
+    "size": 10042281
+  },
+  "editor": {
+    "author": {
+      "checks": 8,
+      "shots": 14,
+      "sameTab": true,
+      "sameContext": true,
+      "reloads": 0,
+      "contextLosses": 0
+    },
+    "validation": {
+      "checks": 14,
+      "shots": 61,
+      "sameTab": true,
+      "sameContext": true,
+      "reloads": 0,
+      "contextLosses": 0
+    },
+    "history": {
+      "firstHash": "4a683875b11afc9a9becd0243830721132c285e6e33cb4e54a994d0aa4c2e451",
+      "restoredHash": "4a683875b11afc9a9becd0243830721132c285e6e33cb4e54a994d0aa4c2e451",
+      "restartedBeforeCurrent": true,
+      "reason": "초기 독립 HTML 검사 도중 경로 오류로 전용 프로세스가 종료된 뒤 수정하고 같은 초기 해시를 새 전용 탭에 복원했습니다."
+    },
+    "sameContextDuringRecoilWork": true,
+    "sameBuild": true,
+    "idleDraws": 0,
+    "idleMs": 1000
+  },
+  "rendering": {
+    "webgl": 2,
+    "threeRevision": 128,
+    "geometry": "MetaHuman",
+    "bodyLod": 1,
+    "faceLod": 2,
+    "drivenJoints": 22,
+    "actors": [
+      {
+        "preset": "Trey",
+        "parts": [
+          [
+            "v09 / body",
+            3686,
+            6562
+          ],
+          [
+            "v09 / face",
+            6185,
+            11950
+          ],
+          [
+            "v09 / eyes",
+            484,
+            880
+          ],
+          [
+            "v09 / mouth",
+            1765,
+            3092
+          ]
+        ],
+        "alignedSeamVertices": 47,
+        "bonesMaxErrorMeters": 0
+      },
+      {
+        "preset": "Lorenzo",
+        "parts": [
+          [
+            "v09 / body",
+            3687,
+            6575
+          ],
+          [
+            "v09 / face",
+            6185,
+            11950
+          ],
+          [
+            "v09 / eyes",
+            484,
+            880
+          ],
+          [
+            "v09 / mouth",
+            1765,
+            3092
+          ]
+        ],
+        "alignedSeamVertices": 47,
+        "bonesMaxErrorMeters": 0
+      }
+    ],
+    "collision": {
+      "calls": 238,
+      "contacts": 1,
+      "headSamples": [
+        3228,
+        3281
+      ],
+      "grid": [
+        72,
+        78,
+        69
+      ],
+      "step": 0.004,
+      "precision": 0.00025
+    }
+  },
+  "reaction": {
+    "model": "neck pivot, local YXZ, m, kg, s, deg",
+    "solverHz": 480,
+    "physicsHz": 120,
+    "checks": 48,
+    "frames": 5380,
+    "views": 120,
+    "negatives": [
+      {
+        "route": "back",
+        "score": 0,
+        "impulses": 0,
+        "ok": true
+      },
+      {
+        "route": "side",
+        "score": 0,
+        "impulses": 0,
+        "ok": true
+      },
+      {
+        "route": "weave",
+        "score": 0,
+        "impulses": 0,
+        "ok": true
+      },
+      {
+        "route": "duck",
+        "score": 0,
+        "impulses": 0,
+        "ok": true
+      },
+      {
+        "route": "both",
+        "score": 0,
+        "impulses": 0,
+        "ok": true
+      },
+      {
+        "route": "far",
+        "score": 0,
+        "impulses": 0,
+        "ok": true
+      },
+      {
+        "route": "miss",
+        "score": 0,
+        "impulses": 0,
+        "ok": true
+      },
+      {
+        "route": "body",
+        "realImpulseCount": 1,
+        "secondApplied": false,
+        "ok": true
+      },
+      {
+        "route": "guard",
+        "realImpulseCount": 1,
+        "secondApplied": false,
+        "ok": true
+      },
+      {
+        "route": "blocked",
+        "realImpulseCount": 1,
+        "secondApplied": false,
+        "ok": true
+      }
+    ],
+    "maxDifferenceDegrees": 0.2724955,
+    "maxPeakTimeDifferenceSeconds": 0.0166667,
+    "maxContactTimeDifferenceSeconds": 0,
+    "maxNeckErrorMm": 0,
+    "maxSkullErrorMm": 0,
+    "maxSkullRotationError": 0.000003,
+    "maxStopDrift": 0,
+    "maxRecoveryDegrees": 0.8697422,
+    "reference": [
+      {
+        "move": "R1",
+        "t": 0.6583333,
+        "wall": 0.6583333,
+        "kind": "jab",
+        "hand": 0,
+        "to": 1,
+        "gap": -0.0032878,
+        "zone": "face",
+        "point": [
+          0.0066,
+          1.5388,
+          0.9652
+        ],
+        "local": [
+          0.0071,
+          -0.0289,
+          0.1086
+        ],
+        "lever": [
+          0.0066,
+          0.0673,
+          0.1297
+        ],
+        "normal": [
+          -0.3216,
+          0.0412,
+          -0.946
+        ],
+        "v": [
+          -0.5549,
+          3.6423,
+          -5.0727
+        ],
+        "closing": 5.127295,
+        "speed": 6.2695367,
+        "linear": [
+          -0.6651,
+          1.6275,
+          -3.4421
+        ],
+        "angular": [
+          -0.4427,
+          -0.0636,
+          0.0555
+        ],
+        "carry": 0.645,
+        "mass": 4.3,
+        "inertia": [
+          0.064822,
+          0.0191787,
+          0.0577817
+        ],
+        "rx": [
+          -13.8526627,
+          -5.8603197,
+          1.2266015
+        ],
+        "peakAt": [
+          0.0916667,
+          0.075,
+          0.0583333
+        ],
+        "rib": 3.7345739,
+        "ribAt": 0.1916667,
+        "world": 16.9606612,
+        "worldAt": 0.1083333,
+        "maxMm": 64.2163599,
+        "angularError": 0.0000676,
+        "at600": 0.3317681
+      },
+      {
+        "move": "R2",
+        "t": 1.025,
+        "wall": 1.05,
+        "kind": "cross",
+        "hand": 1,
+        "to": 1,
+        "gap": -0.0033212,
+        "zone": "face",
+        "point": [
+          0.0156,
+          1.5496,
+          0.9949
+        ],
+        "local": [
+          -0.0005,
+          -0.024,
+          0.1096
+        ],
+        "lever": [
+          -0.001,
+          0.0721,
+          0.1308
+        ],
+        "normal": [
+          -0.1489,
+          -0.1561,
+          -0.9764
+        ],
+        "v": [
+          0.2265,
+          3.722,
+          -4.6735
+        ],
+        "closing": 3.9486016,
+        "speed": 5.9788434,
+        "linear": [
+          -0.1575,
+          4.234,
+          -8.8081
+        ],
+        "angular": [
+          -1.189,
+          -0.0297,
+          0.007
+        ],
+        "carry": 2.65,
+        "mass": 4.3,
+        "inertia": [
+          0.064822,
+          0.0191787,
+          0.0577817
+        ],
+        "rx": [
+          -29.7412842,
+          -2.6553051,
+          0.1495065
+        ],
+        "peakAt": [
+          0.0916667,
+          0.075,
+          0.0583333
+        ],
+        "rib": 5.9214731,
+        "ribAt": 0.1916667,
+        "world": 34.3723526,
+        "worldAt": 0.1083333,
+        "maxMm": 128.8856768,
+        "angularError": 0.0003406,
+        "at600": 0.8697422
+      },
+      {
+        "move": "R3",
+        "t": 0.775,
+        "wall": 0.775,
+        "kind": "hook",
+        "hand": 0,
+        "to": 1,
+        "gap": -0.0046284,
+        "zone": "face",
+        "point": [
+          0.0326,
+          1.4881,
+          1.0118
+        ],
+        "local": [
+          -0.02,
+          -0.0896,
+          0.0771
+        ],
+        "lever": [
+          -0.0205,
+          0.0065,
+          0.0982
+        ],
+        "normal": [
+          0.528,
+          0.2105,
+          -0.8227
+        ],
+        "v": [
+          2.85,
+          0.532,
+          -9.0079
+        ],
+        "closing": 9.0279849,
+        "speed": 9.4629345,
+        "linear": [
+          8.0119,
+          2.3444,
+          -18.9061
+        ],
+        "angular": [
+          -0.3533,
+          0.3995,
+          -0.1002
+        ],
+        "carry": 3.1742561,
+        "mass": 4.3,
+        "inertia": [
+          0.064822,
+          0.0191787,
+          0.0577817
+        ],
+        "rx": [
+          -11.225459,
+          31.3093084,
+          -2.209784
+        ],
+        "peakAt": [
+          0.0916667,
+          0.075,
+          0.0583333
+        ],
+        "rib": 8.4959339,
+        "ribAt": 0.1833333,
+        "world": 34.2001255,
+        "worldAt": 0.0833333,
+        "maxMm": 88.0701775,
+        "angularError": 0.0003661,
+        "at600": 0.3265664
+      },
+      {
+        "move": "R4",
+        "t": 0.675,
+        "wall": 0.675,
+        "kind": "upper",
+        "hand": 1,
+        "to": 1,
+        "gap": -0.0036737,
+        "zone": "face",
+        "point": [
+          0.0151,
+          1.468,
+          1.0112
+        ],
+        "local": [
+          -0.0042,
+          -0.108,
+          0.0794
+        ],
+        "lever": [
+          -0.0047,
+          -0.0118,
+          0.1005
+        ],
+        "normal": [
+          0.0356,
+          0.5638,
+          -0.8251
+        ],
+        "v": [
+          -0.5271,
+          5.3827,
+          -2.1371
+        ],
+        "closing": 4.7793679,
+        "speed": 5.8153292,
+        "linear": [
+          -0.7048,
+          11.5865,
+          -7.4449
+        ],
+        "angular": [
+          -1.0767,
+          -0.1056,
+          -0.0624
+        ],
+        "carry": 4.3078162,
+        "mass": 4.3,
+        "inertia": [
+          0.064822,
+          0.0191787,
+          0.0577817
+        ],
+        "rx": [
+          -28.1223635,
+          -9.6507672,
+          -1.3803188
+        ],
+        "peakAt": [
+          0.0916667,
+          0.075,
+          0.0583333
+        ],
+        "rib": 6.2101295,
+        "ribAt": 0.1916667,
+        "world": 33.5853998,
+        "worldAt": 0.1083333,
+        "maxMm": 119.1558154,
+        "angularError": 0.0004478,
+        "at600": 0.8037332
+      },
+      {
+        "move": "B",
+        "t": 1.5329035,
+        "wall": 1.7166667,
+        "kind": "counter",
+        "hand": 1,
+        "to": 1,
+        "gap": -0.0003392,
+        "zone": "face",
+        "point": [
+          0.0186,
+          1.5344,
+          0.9541
+        ],
+        "local": [
+          -0.0001,
+          -0.0152,
+          0.105
+        ],
+        "lever": [
+          -0.0006,
+          0.0809,
+          0.1262
+        ],
+        "normal": [
+          -0.0485,
+          -0.2381,
+          -0.97
+        ],
+        "v": [
+          0.5177,
+          1.8234,
+          -2.8134
+        ],
+        "closing": 2.2696968,
+        "speed": 3.3923536,
+        "linear": [
+          0.733,
+          2.4337,
+          -6.6965
+        ],
+        "angular": [
+          -0.8489,
+          0.0887,
+          -0.0607
+        ],
+        "carry": 4.1291306,
+        "mass": 4.3,
+        "inertia": [
+          0.064822,
+          0.0191787,
+          0.0577817
+        ],
+        "rx": [
+          -23.9181712,
+          8.1404863,
+          -1.3419987
+        ],
+        "peakAt": [
+          0.0891376,
+          0.0765146,
+          0.0601823
+        ],
+        "rib": 5.6075806,
+        "ribAt": 0.1856033,
+        "world": 28.3902826,
+        "worldAt": 0.1033488,
+        "maxMm": 105.039532,
+        "angularError": 0.0002225,
+        "at600": 0.6611939
+      },
+      {
+        "move": "B1",
+        "t": 1.5245702,
+        "wall": 1.7,
+        "kind": "counter",
+        "hand": 0,
+        "to": 1,
+        "gap": -0.0035213,
+        "zone": "face",
+        "point": [
+          -0.0012,
+          1.5307,
+          0.9469
+        ],
+        "local": [
+          0.0066,
+          -0.0186,
+          0.1039
+        ],
+        "lever": [
+          0.0061,
+          0.0775,
+          0.1251
+        ],
+        "normal": [
+          -0.3355,
+          -0.1535,
+          -0.9294
+        ],
+        "v": [
+          -0.5992,
+          2.8117,
+          -2.6616
+        ],
+        "closing": 2.2431336,
+        "speed": 3.9177042,
+        "linear": [
+          -1.7513,
+          3.1934,
+          -6.1482
+        ],
+        "angular": [
+          -0.8762,
+          -0.1815,
+          0.1553
+        ],
+        "carry": 4.1291306,
+        "mass": 4.3,
+        "inertia": [
+          0.064822,
+          0.0191787,
+          0.0577817
+        ],
+        "rx": [
+          -24.4880733,
+          -16.2007714,
+          3.4104382
+        ],
+        "peakAt": [
+          0.0909666,
+          0.0790888,
+          0.058956
+        ],
+        "rib": 6.7726449,
+        "ribAt": 0.1856033,
+        "world": 32.1120775,
+        "worldAt": 0.1043763,
+        "maxMm": 107.8478163,
+        "angularError": 0.0002538,
+        "at600": 0.6900713
+      },
+      {
+        "move": "hurt",
+        "t": 1.1416667,
+        "wall": 1.1416667,
+        "kind": "jab",
+        "hand": 0,
+        "to": 0,
+        "gap": -0.001863,
+        "zone": "face",
+        "point": [
+          -0.0065,
+          1.5358,
+          0.1504
+        ],
+        "local": [
+          0.0092,
+          -0.0333,
+          0.1154
+        ],
+        "lever": [
+          0.0097,
+          0.0506,
+          0.1304
+        ],
+        "normal": [
+          -0.2993,
+          0.1008,
+          -0.9488
+        ],
+        "v": [
+          -1.2203,
+          0.749,
+          -2.5025
+        ],
+        "closing": 2.815124,
+        "speed": 2.8831201,
+        "linear": [
+          -0.9844,
+          0.5247,
+          -2.3406
+        ],
+        "angular": [
+          -0.1869,
+          -0.1056,
+          0.0549
+        ],
+        "carry": 0.8963677,
+        "mass": 4.3,
+        "inertia": [
+          0.0559987,
+          0.019815,
+          0.0483227
+        ],
+        "rx": [
+          -6.9948533,
+          -9.3438282,
+          1.4522337
+        ],
+        "peakAt": [
+          0.0916667,
+          0.075,
+          0.0583333
+        ],
+        "rib": 3.2212713,
+        "ribAt": 0.1833333,
+        "world": 12.4345157,
+        "worldAt": 0.0916667,
+        "maxMm": 35.1309618,
+        "angularError": 0.0000764,
+        "at600": 0.1696992
+      },
+      {
+        "move": "hurt1",
+        "t": 1.1333333,
+        "wall": 1.1333333,
+        "kind": "cross",
+        "hand": 1,
+        "to": 0,
+        "gap": -0.0034308,
+        "zone": "face",
+        "point": [
+          -0.0221,
+          1.5348,
+          0.1517
+        ],
+        "local": [
+          -0.0065,
+          -0.0336,
+          0.1173
+        ],
+        "lever": [
+          -0.0059,
+          0.0503,
+          0.1323
+        ],
+        "normal": [
+          0.1202,
+          0.0334,
+          -0.9922
+        ],
+        "v": [
+          0.1266,
+          0.335,
+          -3.0429
+        ],
+        "closing": 3.0455214,
+        "speed": 3.0638719,
+        "linear": [
+          0.5275,
+          0.6046,
+          -7.4062
+        ],
+        "angular": [
+          -0.4528,
+          0.0258,
+          -0.0301
+        ],
+        "carry": 3.6835,
+        "mass": 4.3,
+        "inertia": [
+          0.0559987,
+          0.019815,
+          0.0483227
+        ],
+        "rx": [
+          -16.1294401,
+          2.3087023,
+          -0.7975314
+        ],
+        "peakAt": [
+          0.0916667,
+          0.075,
+          0.0583333
+        ],
+        "rib": 4.2001525,
+        "ribAt": 0.1833333,
+        "world": 18.9832304,
+        "worldAt": 0.1083333,
+        "maxMm": 78.235896,
+        "angularError": 0.000404,
+        "at600": 0.3907919
+      }
+    ],
+    "tests": [
+      {
+        "move": "R1",
+        "fps": 30,
+        "constantHalf": false,
+        "scored": 1,
+        "impulses": 1,
+        "peak": 16.7910934,
+        "at": 0.0916667,
+        "neckDegrees": [
+          -13.8526627,
+          -5.7899594,
+          1.2266015
+        ],
+        "returnDegrees": 0.0011577,
+        "ok": true
+      },
+      {
+        "move": "R1",
+        "fps": 60,
+        "constantHalf": false,
+        "scored": 1,
+        "impulses": 1,
+        "peak": 16.9606612,
+        "at": 0.1083333,
+        "neckDegrees": [
+          -13.8526627,
+          -5.8603197,
+          1.2266015
+        ],
+        "returnDegrees": 0.0011577,
+        "ok": true
+      },
+      {
+        "move": "R1",
+        "fps": 120,
+        "constantHalf": false,
+        "scored": 1,
+        "impulses": 1,
+        "peak": 16.9606612,
+        "at": 0.1083333,
+        "neckDegrees": [
+          -13.8526627,
+          -5.8603197,
+          1.2266015
+        ],
+        "returnDegrees": 0.0017097,
+        "ok": true
+      },
+      {
+        "move": "R1",
+        "fps": 30,
+        "constantHalf": true,
+        "scored": 1,
+        "impulses": 1,
+        "peak": 16.9945314,
+        "at": 0.1041667,
+        "neckDegrees": [
+          -13.4102239,
+          -7.0128932,
+          1.3532536
+        ],
+        "returnDegrees": 0.0013755,
+        "ok": true
+      },
+      {
+        "move": "R1",
+        "fps": 60,
+        "constantHalf": true,
+        "scored": 1,
+        "impulses": 1,
+        "peak": 16.9945314,
+        "at": 0.1041667,
+        "neckDegrees": [
+          -13.4235099,
+          -7.0569017,
+          1.357748
+        ],
+        "returnDegrees": 0.0019586,
+        "ok": true
+      },
+      {
+        "move": "R1",
+        "fps": 120,
+        "constantHalf": true,
+        "scored": 1,
+        "impulses": 1,
+        "peak": 16.9945314,
+        "at": 0.1041667,
+        "neckDegrees": [
+          -13.432328,
+          -7.0569017,
+          1.3593124
+        ],
+        "returnDegrees": 0.0019586,
+        "ok": true
+      },
+      {
+        "move": "R2",
+        "fps": 30,
+        "constantHalf": false,
+        "scored": 2,
+        "impulses": 2,
+        "peak": 34.2060685,
+        "at": 0.1166667,
+        "neckDegrees": [
+          -29.6758247,
+          -2.6399772,
+          0.148357
+        ],
+        "returnDegrees": 0.0074203,
+        "ok": true
+      },
+      {
+        "move": "R2",
+        "fps": 60,
+        "constantHalf": false,
+        "scored": 2,
+        "impulses": 2,
+        "peak": 34.3705263,
+        "at": 0.1,
+        "neckDegrees": [
+          -29.6758247,
+          -2.6399772,
+          0.148357
+        ],
+        "returnDegrees": 0.0267219,
+        "ok": true
+      },
+      {
+        "move": "R2",
+        "fps": 120,
+        "constantHalf": false,
+        "scored": 2,
+        "impulses": 2,
+        "peak": 34.3723526,
+        "at": 0.1083333,
+        "neckDegrees": [
+          -29.7412842,
+          -2.6553051,
+          0.1495065
+        ],
+        "returnDegrees": 0.0267219,
+        "ok": true
+      },
+      {
+        "move": "R2",
+        "fps": 30,
+        "constantHalf": true,
+        "scored": 2,
+        "impulses": 2,
+        "peak": 34.2802286,
+        "at": 0.1041667,
+        "neckDegrees": [
+          -29.5782022,
+          -2.960609,
+          0.1943067
+        ],
+        "returnDegrees": 0.020527,
+        "ok": true
+      },
+      {
+        "move": "R2",
+        "fps": 60,
+        "constantHalf": true,
+        "scored": 2,
+        "impulses": 2,
+        "peak": 34.2802286,
+        "at": 0.1041667,
+        "neckDegrees": [
+          -29.5782022,
+          -2.960609,
+          0.1943067
+        ],
+        "returnDegrees": 0.020527,
+        "ok": true
+      },
+      {
+        "move": "R2",
+        "fps": 120,
+        "constantHalf": true,
+        "scored": 2,
+        "impulses": 2,
+        "peak": 34.2802286,
+        "at": 0.1041667,
+        "neckDegrees": [
+          -29.5894853,
+          -2.9653591,
+          0.1945789
+        ],
+        "returnDegrees": 0.0265485,
+        "ok": true
+      },
+      {
+        "move": "R3",
+        "fps": 30,
+        "constantHalf": false,
+        "scored": 1,
+        "impulses": 1,
+        "peak": 34.1583537,
+        "at": 0.0916667,
+        "neckDegrees": [
+          -11.225459,
+          31.0405696,
+          -2.209784
+        ],
+        "returnDegrees": 0.0118239,
+        "ok": true
+      },
+      {
+        "move": "R3",
+        "fps": 60,
+        "constantHalf": false,
+        "scored": 1,
+        "impulses": 1,
+        "peak": 34.1583537,
+        "at": 0.0916667,
+        "neckDegrees": [
+          -11.225459,
+          31.3093084,
+          -2.209784
+        ],
+        "returnDegrees": 0.0137983,
+        "ok": true
+      },
+      {
+        "move": "R3",
+        "fps": 120,
+        "constantHalf": false,
+        "scored": 1,
+        "impulses": 1,
+        "peak": 34.2001255,
+        "at": 0.0833333,
+        "neckDegrees": [
+          -11.225459,
+          31.3093084,
+          -2.209784
+        ],
+        "returnDegrees": 0.0147918,
+        "ok": true
+      },
+      {
+        "move": "R3",
+        "fps": 30,
+        "constantHalf": true,
+        "scored": 1,
+        "impulses": 1,
+        "peak": 33.4325437,
+        "at": 0.0916667,
+        "neckDegrees": [
+          -13.486128,
+          29.4185887,
+          -3.0985735
+        ],
+        "returnDegrees": 0.0102408,
+        "ok": true
+      },
+      {
+        "move": "R3",
+        "fps": 60,
+        "constantHalf": true,
+        "scored": 1,
+        "impulses": 1,
+        "peak": 33.4325437,
+        "at": 0.0916667,
+        "neckDegrees": [
+          -13.486128,
+          29.4185887,
+          -3.0985735
+        ],
+        "returnDegrees": 0.0102408,
+        "ok": true
+      },
+      {
+        "move": "R3",
+        "fps": 120,
+        "constantHalf": true,
+        "scored": 1,
+        "impulses": 1,
+        "peak": 33.4619612,
+        "at": 0.0875,
+        "neckDegrees": [
+          -13.486128,
+          29.4538732,
+          -3.0985735
+        ],
+        "returnDegrees": 0.0102408,
+        "ok": true
+      },
+      {
+        "move": "R4",
+        "fps": 30,
+        "constantHalf": false,
+        "scored": 1,
+        "impulses": 1,
+        "peak": 33.3129043,
+        "at": 0.0916667,
+        "neckDegrees": [
+          -28.1223635,
+          -9.5367726,
+          -1.3803188
+        ],
+        "returnDegrees": 0.0028128,
+        "ok": true
+      },
+      {
+        "move": "R4",
+        "fps": 60,
+        "constantHalf": false,
+        "scored": 1,
+        "impulses": 1,
+        "peak": 33.5853998,
+        "at": 0.1083333,
+        "neckDegrees": [
+          -28.1223635,
+          -9.6507672,
+          -1.3803188
+        ],
+        "returnDegrees": 0.0057292,
+        "ok": true
+      },
+      {
+        "move": "R4",
+        "fps": 120,
+        "constantHalf": false,
+        "scored": 1,
+        "impulses": 1,
+        "peak": 33.5853998,
+        "at": 0.1083333,
+        "neckDegrees": [
+          -28.1223635,
+          -9.6507672,
+          -1.3803188
+        ],
+        "returnDegrees": 0.0075042,
+        "ok": true
+      },
+      {
+        "move": "R4",
+        "fps": 30,
+        "constantHalf": true,
+        "scored": 1,
+        "impulses": 1,
+        "peak": 38.1589494,
+        "at": 0.1,
+        "neckDegrees": [
+          -27.0467502,
+          -21.610565,
+          -3.2227296
+        ],
+        "returnDegrees": 0.0071325,
+        "ok": true
+      },
+      {
+        "move": "R4",
+        "fps": 60,
+        "constantHalf": true,
+        "scored": 1,
+        "impulses": 1,
+        "peak": 38.1589494,
+        "at": 0.1,
+        "neckDegrees": [
+          -27.1128165,
+          -21.6114635,
+          -3.2459472
+        ],
+        "returnDegrees": 0.0071325,
+        "ok": true
+      },
+      {
+        "move": "R4",
+        "fps": 120,
+        "constantHalf": true,
+        "scored": 1,
+        "impulses": 1,
+        "peak": 38.1804757,
+        "at": 0.0958333,
+        "neckDegrees": [
+          -27.1128165,
+          -21.6417318,
+          -3.2459472
+        ],
+        "returnDegrees": 0.0071325,
+        "ok": true
+      },
+      {
+        "move": "B",
+        "fps": 30,
+        "constantHalf": false,
+        "scored": 1,
+        "impulses": 1,
+        "peak": 28.1747949,
+        "at": 0.1190358,
+        "neckDegrees": [
+          -23.9181712,
+          8.0744561,
+          -1.3353179
+        ],
+        "returnDegrees": 0.0073421,
+        "ok": true
+      },
+      {
+        "move": "B",
+        "fps": 60,
+        "constantHalf": false,
+        "scored": 1,
+        "impulses": 1,
+        "peak": 28.3902826,
+        "at": 0.1033488,
+        "neckDegrees": [
+          -23.9181712,
+          8.1404863,
+          -1.3380796
+        ],
+        "returnDegrees": 0.0195469,
+        "ok": true
+      },
+      {
+        "move": "B",
+        "fps": 120,
+        "constantHalf": false,
+        "scored": 1,
+        "impulses": 1,
+        "peak": 28.3902826,
+        "at": 0.1033488,
+        "neckDegrees": [
+          -23.9181712,
+          8.1404863,
+          -1.3419987
+        ],
+        "returnDegrees": 0.0195469,
+        "ok": true
+      },
+      {
+        "move": "B",
+        "fps": 30,
+        "constantHalf": true,
+        "scored": 1,
+        "impulses": 1,
+        "peak": 28.339754,
+        "at": 0.1125,
+        "neckDegrees": [
+          -23.9202308,
+          8.146218,
+          -1.340356
+        ],
+        "returnDegrees": 0.0105586,
+        "ok": true
+      },
+      {
+        "move": "B",
+        "fps": 60,
+        "constantHalf": true,
+        "scored": 1,
+        "impulses": 1,
+        "peak": 28.3959319,
+        "at": 0.1041667,
+        "neckDegrees": [
+          -23.9202308,
+          8.146218,
+          -1.340356
+        ],
+        "returnDegrees": 0.0176193,
+        "ok": true
+      },
+      {
+        "move": "B",
+        "fps": 120,
+        "constantHalf": true,
+        "scored": 1,
+        "impulses": 1,
+        "peak": 28.3959319,
+        "at": 0.1041667,
+        "neckDegrees": [
+          -23.9327564,
+          8.146218,
+          -1.3419005
+        ],
+        "returnDegrees": 0.0219795,
+        "ok": true
+      },
+      {
+        "move": "B1",
+        "fps": 30,
+        "constantHalf": false,
+        "scored": 1,
+        "impulses": 1,
+        "peak": 32.1115124,
+        "at": 0.0974709,
+        "neckDegrees": [
+          -24.4616859,
+          -16.1561547,
+          3.3967811
+        ],
+        "returnDegrees": 0.0085712,
+        "ok": true
+      },
+      {
+        "move": "B1",
+        "fps": 60,
+        "constantHalf": false,
+        "scored": 1,
+        "impulses": 1,
+        "peak": 32.1115124,
+        "at": 0.0974709,
+        "neckDegrees": [
+          -24.4616859,
+          -16.1561547,
+          3.4019919
+        ],
+        "returnDegrees": 0.0128955,
+        "ok": true
+      },
+      {
+        "move": "B1",
+        "fps": 120,
+        "constantHalf": false,
+        "scored": 1,
+        "impulses": 1,
+        "peak": 32.1120775,
+        "at": 0.1043763,
+        "neckDegrees": [
+          -24.4880733,
+          -16.2007714,
+          3.4104382
+        ],
+        "returnDegrees": 0.0128955,
+        "ok": true
+      },
+      {
+        "move": "B1",
+        "fps": 30,
+        "constantHalf": true,
+        "scored": 1,
+        "impulses": 1,
+        "peak": 32.1148259,
+        "at": 0.1041667,
+        "neckDegrees": [
+          -24.4599139,
+          -16.1060399,
+          3.3953641
+        ],
+        "returnDegrees": 0.0081657,
+        "ok": true
+      },
+      {
+        "move": "B1",
+        "fps": 60,
+        "constantHalf": true,
+        "scored": 1,
+        "impulses": 1,
+        "peak": 32.1148259,
+        "at": 0.1041667,
+        "neckDegrees": [
+          -24.4788731,
+          -16.2009842,
+          3.4064848
+        ],
+        "returnDegrees": 0.0115553,
+        "ok": true
+      },
+      {
+        "move": "B1",
+        "fps": 120,
+        "constantHalf": true,
+        "scored": 1,
+        "impulses": 1,
+        "peak": 32.1303504,
+        "at": 0.1,
+        "neckDegrees": [
+          -24.4914493,
+          -16.2009842,
+          3.4103553
+        ],
+        "returnDegrees": 0.0147073,
+        "ok": true
+      },
+      {
+        "move": "hurt",
+        "fps": 30,
+        "constantHalf": false,
+        "scored": 1,
+        "impulses": 1,
+        "peak": 12.2344711,
+        "at": 0.1083333,
+        "neckDegrees": [
+          -6.8844317,
+          -9.3438282,
+          1.4060213
+        ],
+        "returnDegrees": 0.0041951,
+        "ok": true
+      },
+      {
+        "move": "hurt",
+        "fps": 60,
+        "constantHalf": false,
+        "scored": 1,
+        "impulses": 1,
+        "peak": 12.4345157,
+        "at": 0.0916667,
+        "neckDegrees": [
+          -6.9948533,
+          -9.3438282,
+          1.4522337
+        ],
+        "returnDegrees": 0.0038753,
+        "ok": true
+      },
+      {
+        "move": "hurt",
+        "fps": 120,
+        "constantHalf": false,
+        "scored": 1,
+        "impulses": 1,
+        "peak": 12.4345157,
+        "at": 0.0916667,
+        "neckDegrees": [
+          -6.9948533,
+          -9.3438282,
+          1.4522337
+        ],
+        "returnDegrees": 0.0038753,
+        "ok": true
+      },
+      {
+        "move": "hurt",
+        "fps": 30,
+        "constantHalf": true,
+        "scored": 1,
+        "impulses": 1,
+        "peak": 12.3668953,
+        "at": 0.0916667,
+        "neckDegrees": [
+          -6.99006,
+          -9.2528977,
+          1.4412048
+        ],
+        "returnDegrees": 0.0038383,
+        "ok": true
+      },
+      {
+        "move": "hurt",
+        "fps": 60,
+        "constantHalf": true,
+        "scored": 1,
+        "impulses": 1,
+        "peak": 12.3668953,
+        "at": 0.0916667,
+        "neckDegrees": [
+          -6.99006,
+          -9.2528977,
+          1.4412048
+        ],
+        "returnDegrees": 0.0038383,
+        "ok": true
+      },
+      {
+        "move": "hurt",
+        "fps": 120,
+        "constantHalf": true,
+        "scored": 1,
+        "impulses": 1,
+        "peak": 12.3668953,
+        "at": 0.0916667,
+        "neckDegrees": [
+          -6.99006,
+          -9.2675058,
+          1.4412048
+        ],
+        "returnDegrees": 0.0039263,
+        "ok": true
+      },
+      {
+        "move": "hurt1",
+        "fps": 30,
+        "constantHalf": false,
+        "scored": 1,
+        "impulses": 1,
+        "peak": 18.9277912,
+        "at": 0.1166667,
+        "neckDegrees": [
+          -16.0400716,
+          2.3085917,
+          -0.7853493
+        ],
+        "returnDegrees": 0.0082389,
+        "ok": true
+      },
+      {
+        "move": "hurt1",
+        "fps": 60,
+        "constantHalf": false,
+        "scored": 1,
+        "impulses": 1,
+        "peak": 18.9277912,
+        "at": 0.1166667,
+        "neckDegrees": [
+          -16.0759021,
+          2.3085917,
+          -0.7917467
+        ],
+        "returnDegrees": 0.0051559,
+        "ok": true
+      },
+      {
+        "move": "hurt1",
+        "fps": 120,
+        "constantHalf": false,
+        "scored": 1,
+        "impulses": 1,
+        "peak": 18.9832304,
+        "at": 0.1083333,
+        "neckDegrees": [
+          -16.1294401,
+          2.3087023,
+          -0.7975314
+        ],
+        "returnDegrees": 0.0051559,
+        "ok": true
+      },
+      {
+        "move": "hurt1",
+        "fps": 30,
+        "constantHalf": true,
+        "scored": 1,
+        "impulses": 1,
+        "peak": 18.8639963,
+        "at": 0.1166667,
+        "neckDegrees": [
+          -16.0842447,
+          0.8757649,
+          -0.6321041
+        ],
+        "returnDegrees": 0.0050393,
+        "ok": true
+      },
+      {
+        "move": "hurt1",
+        "fps": 60,
+        "constantHalf": true,
+        "scored": 1,
+        "impulses": 1,
+        "peak": 18.9114438,
+        "at": 0.1083333,
+        "neckDegrees": [
+          -16.137803,
+          0.8758069,
+          -0.6367239
+        ],
+        "returnDegrees": 0.0050393,
+        "ok": true
+      },
+      {
+        "move": "hurt1",
+        "fps": 120,
+        "constantHalf": true,
+        "scored": 1,
+        "impulses": 1,
+        "peak": 18.9114438,
+        "at": 0.1083333,
+        "neckDegrees": [
+          -16.137803,
+          0.8772229,
+          -0.6367239
+        ],
+        "returnDegrees": 0.0040579,
+        "ok": true
+      }
+    ],
+    "byRate": [
+      {
+        "move": "R1",
+        "half": false,
+        "angle": 0.1695678,
+        "delay": 0.0166667,
+        "t": 0,
+        "ok": true
+      },
+      {
+        "move": "R1",
+        "half": true,
+        "angle": 0,
+        "delay": 0,
+        "t": 0,
+        "ok": true
+      },
+      {
+        "move": "R2",
+        "half": false,
+        "angle": 0.1662841,
+        "delay": 0.0166667,
+        "t": 0,
+        "ok": true
+      },
+      {
+        "move": "R2",
+        "half": true,
+        "angle": 0,
+        "delay": 0,
+        "t": 0,
+        "ok": true
+      },
+      {
+        "move": "R3",
+        "half": false,
+        "angle": 0.0417718,
+        "delay": 0.0083333,
+        "t": 0,
+        "ok": true
+      },
+      {
+        "move": "R3",
+        "half": true,
+        "angle": 0.0294175,
+        "delay": 0.0041667,
+        "t": 0,
+        "ok": true
+      },
+      {
+        "move": "R4",
+        "half": false,
+        "angle": 0.2724955,
+        "delay": 0.0166667,
+        "t": 0,
+        "ok": true
+      },
+      {
+        "move": "R4",
+        "half": true,
+        "angle": 0.0215263,
+        "delay": 0.0041667,
+        "t": 0,
+        "ok": true
+      },
+      {
+        "move": "B",
+        "half": false,
+        "angle": 0.2154876,
+        "delay": 0.015687,
+        "t": 0,
+        "ok": true
+      },
+      {
+        "move": "B",
+        "half": true,
+        "angle": 0.0561779,
+        "delay": 0.0083333,
+        "t": 0,
+        "ok": true
+      },
+      {
+        "move": "B1",
+        "half": false,
+        "angle": 0.0005651,
+        "delay": 0.0069054,
+        "t": 0,
+        "ok": true
+      },
+      {
+        "move": "B1",
+        "half": true,
+        "angle": 0.0155245,
+        "delay": 0.0041667,
+        "t": 0,
+        "ok": true
+      },
+      {
+        "move": "hurt",
+        "half": false,
+        "angle": 0.2000446,
+        "delay": 0.0166667,
+        "t": 0,
+        "ok": true
+      },
+      {
+        "move": "hurt",
+        "half": true,
+        "angle": 0,
+        "delay": 0,
+        "t": 0,
+        "ok": true
+      },
+      {
+        "move": "hurt1",
+        "half": false,
+        "angle": 0.0554392,
+        "delay": 0.0083333,
+        "t": 0,
+        "ok": true
+      },
+      {
+        "move": "hurt1",
+        "half": true,
+        "angle": 0.0474475,
+        "delay": 0.0083333,
+        "t": 0,
+        "ok": true
+      }
+    ],
+    "recordings": [
+      {
+        "file": "Punch3D_v09.mp4",
+        "hits": 5,
+        "sequences": 1
+      },
+      {
+        "file": "Punch3D_v09_mobile.mp4",
+        "hits": 3,
+        "sequences": 1
+      },
+      {
+        "file": "Punch3D_v09_Reaction.mp4",
+        "hits": 9,
+        "sequences": 8
+      }
+    ]
+  },
+  "inputs": {
+    "passed": 47,
+    "tests": [
+      [
+        "intro-frozen",
+        true
+      ],
+      [
+        "two-finger-down",
+        true
+      ],
+      [
+        "first-counter",
+        true
+      ],
+      [
+        "L1-input",
+        true
+      ],
+      [
+        "L1-contact",
+        true
+      ],
+      [
+        "L2-input",
+        true
+      ],
+      [
+        "L2-contact",
+        true
+      ],
+      [
+        "L3-input",
+        true
+      ],
+      [
+        "L3-contact",
+        true
+      ],
+      [
+        "L4-input",
+        true
+      ],
+      [
+        "L4-contact",
+        true
+      ],
+      [
+        "R1-input",
+        true
+      ],
+      [
+        "R1-contact",
+        true
+      ],
+      [
+        "R2-input",
+        true
+      ],
+      [
+        "R2-contact",
+        true
+      ],
+      [
+        "R3-input",
+        true
+      ],
+      [
+        "R3-contact",
+        true
+      ],
+      [
+        "R4-input",
+        true
+      ],
+      [
+        "R4-contact",
+        true
+      ],
+      [
+        "chord-0",
+        true
+      ],
+      [
+        "chord-1",
+        true
+      ],
+      [
+        "chord-2",
+        true
+      ],
+      [
+        "chord-3",
+        true
+      ],
+      [
+        "chord-4",
+        true
+      ],
+      [
+        "chord-5",
+        true
+      ],
+      [
+        "chord-6",
+        true
+      ],
+      [
+        "center-target",
+        true
+      ],
+      [
+        "cancel",
+        true
+      ],
+      [
+        "ring-once-0",
+        true
+      ],
+      [
+        "ring-once-1",
+        true
+      ],
+      [
+        "ring-once-2",
+        true
+      ],
+      [
+        "ring-once-3",
+        true
+      ],
+      [
+        "legacy-left",
+        true
+      ],
+      [
+        "legacy-right",
+        true
+      ],
+      [
+        "legacy-double",
+        true
+      ],
+      [
+        "bad-timing",
+        true
+      ],
+      [
+        "bad-late",
+        true
+      ],
+      [
+        "auto-step",
+        true
+      ],
+      [
+        "key-Space",
+        true
+      ],
+      [
+        "key-KeyF",
+        true
+      ],
+      [
+        "key-KeyJ",
+        true
+      ],
+      [
+        "key-KeyA",
+        true
+      ],
+      [
+        "key-ArrowRight",
+        true
+      ],
+      [
+        "pause-preserves-time",
+        true
+      ],
+      [
+        "view-change",
+        true
+      ],
+      [
+        "help-escape",
+        true
+      ],
+      [
+        "restart-short-round",
+        true
+      ]
+    ]
+  },
+  "timing": {
+    "samples": 378,
+    "inWindow": 136,
+    "counters": 136,
+    "outside": 242,
+    "falseSlow": 0,
+    "falseCounter": 0
+  },
+  "collisionChecks": {
+    "scenarios": [
+      [
+        "normal",
+        true,
+        0.5,
+        7
+      ],
+      [
+        "cross",
+        true,
+        0.5,
+        7
+      ],
+      [
+        "outside",
+        true,
+        1,
+        0
+      ],
+      [
+        "retreat",
+        true,
+        1,
+        0
+      ],
+      [
+        "miss",
+        true,
+        1,
+        0
+      ],
+      [
+        "late",
+        true,
+        1,
+        4
+      ],
+      [
+        "open",
+        true,
+        1,
+        4
+      ],
+      [
+        "free",
+        true,
+        1,
+        0
+      ]
+    ],
+    "surfaceTests": [
+      {
+        "test": "slip-0",
+        "samples": 106,
+        "incomingMinimumMm": 7.06,
+        "deepestOutgoingMm": -1.42,
+        "contacts": [
+          {
+            "t": 1.5329,
+            "signedDistanceMm": -0.34
+          }
+        ]
+      },
+      {
+        "test": "slip-1",
+        "samples": 106,
+        "incomingMinimumMm": 6.67,
+        "deepestOutgoingMm": -4.55,
+        "contacts": [
+          {
+            "t": 1.5246,
+            "signedDistanceMm": -3.57
+          }
+        ]
+      },
+      {
+        "test": "open-undefined",
+        "samples": 44,
+        "incomingMinimumMm": -5.03,
+        "contacts": [
+          {
+            "t": 1.1417,
+            "signedDistanceMm": -2
+          }
+        ]
+      },
+      {
+        "test": "open-1",
+        "samples": 44,
+        "incomingMinimumMm": -3.57,
+        "contacts": [
+          {
+            "t": 1.1333,
+            "signedDistanceMm": -3.37
+          }
+        ]
+      },
+      {
+        "test": "R1",
+        "samples": 61,
+        "deepestOutgoingMm": -3.29,
+        "contacts": [
+          {
+            "t": 0.6583,
+            "signedDistanceMm": -3.29
+          }
+        ]
+      },
+      {
+        "test": "R2",
+        "samples": 86,
+        "deepestOutgoingMm": -3.43,
+        "contacts": [
+          {
+            "t": 0.7167,
+            "signedDistanceMm": -3.25
+          },
+          {
+            "t": 1.025,
+            "signedDistanceMm": -3.43
+          }
+        ]
+      },
+      {
+        "test": "R3",
+        "samples": 68,
+        "deepestOutgoingMm": -4.69,
+        "contacts": [
+          {
+            "t": 0.775,
+            "signedDistanceMm": -4.69
+          }
+        ]
+      },
+      {
+        "test": "R4",
+        "samples": 64,
+        "deepestOutgoingMm": -4.67,
+        "contacts": [
+          {
+            "t": 0.675,
+            "signedDistanceMm": -3.71
+          }
+        ]
+      }
+    ],
+    "glovePairs": [
+      {
+        "trial": {
+          "att": 0
+        },
+        "steps": 165,
+        "overlapsBelowMinus4Mm": 0
+      },
+      {
+        "trial": {
+          "att": 1
+        },
+        "steps": 165,
+        "overlapsBelowMinus4Mm": 0
+      },
+      {
+        "trial": {
+          "att": 0,
+          "move": null
+        },
+        "steps": 235,
+        "overlapsBelowMinus4Mm": 0
+      },
+      {
+        "trial": {
+          "att": 1,
+          "move": null
+        },
+        "steps": 235,
+        "overlapsBelowMinus4Mm": 0
+      },
+      {
+        "trial": {
+          "move": "R1",
+          "free": true,
+          "start": 0.225,
+          "to": 1.35
+        },
+        "steps": 136,
+        "overlapsBelowMinus4Mm": 0
+      },
+      {
+        "trial": {
+          "move": "R2",
+          "free": true,
+          "start": 0.225,
+          "to": 1.35
+        },
+        "steps": 127,
+        "overlapsBelowMinus4Mm": 0
+      },
+      {
+        "trial": {
+          "move": "R3",
+          "free": true,
+          "start": 0.225,
+          "to": 1.35
+        },
+        "steps": 118,
+        "overlapsBelowMinus4Mm": 0
+      },
+      {
+        "trial": {
+          "move": "R4",
+          "free": true,
+          "start": 0.225,
+          "to": 1.35
+        },
+        "steps": 109,
+        "overlapsBelowMinus4Mm": 0
+      },
+      {
+        "trial": {
+          "move": "L1",
+          "start": 0.72,
+          "to": 1.57
+        },
+        "steps": 103,
+        "overlapsBelowMinus4Mm": 0
+      },
+      {
+        "trial": {
+          "move": "L2",
+          "start": 0.72,
+          "to": 1.57
+        },
+        "steps": 94,
+        "overlapsBelowMinus4Mm": 0
+      },
+      {
+        "trial": {
+          "move": "L3",
+          "start": 0.72,
+          "to": 1.57
+        },
+        "steps": 85,
+        "overlapsBelowMinus4Mm": 0
+      },
+      {
+        "trial": {
+          "move": "L4",
+          "start": 0.72,
+          "to": 1.57
+        },
+        "steps": 76,
+        "overlapsBelowMinus4Mm": 0
+      }
+    ],
+    "jointMotion": [
+      {
+        "trial": {
+          "att": 0
+        },
+        "events": [
+          {
+            "t": 1.5329,
+            "arm": 1,
+            "kind": "counter",
+            "gap": -0.34,
+            "angle": 148.4,
+            "waist": 0.323,
+            "torso": 0.46
+          }
+        ],
+        "maxAngularStep": 11.27
+      },
+      {
+        "trial": {
+          "att": 1
+        },
+        "events": [
+          {
+            "t": 1.5246,
+            "arm": 0,
+            "kind": "counter",
+            "gap": -3.52,
+            "angle": 141.5,
+            "waist": -0.369,
+            "torso": -0.622
+          }
+        ],
+        "maxAngularStep": 14.57
+      },
+      {
+        "trial": {
+          "att": 0,
+          "move": null
+        },
+        "events": [
+          {
+            "t": 1.1417,
+            "arm": 0,
+            "kind": "hit",
+            "gap": -1.86,
+            "angle": 142.2,
+            "waist": -0.313,
+            "torso": -0.576
+          }
+        ],
+        "maxAngularStep": 7.05
+      },
+      {
+        "trial": {
+          "att": 1,
+          "move": null
+        },
+        "events": [
+          {
+            "t": 1.1333,
+            "arm": 1,
+            "kind": "hit",
+            "gap": -3.43,
+            "angle": 134,
+            "waist": 0.265,
+            "torso": 0.384
+          }
+        ],
+        "maxAngularStep": 7.57
+      },
+      {
+        "trial": {
+          "move": "R1",
+          "free": true,
+          "start": 0.225,
+          "to": 1.35
+        },
+        "events": [
+          {
+            "t": 0.6583,
+            "arm": 0,
+            "kind": "jab",
+            "gap": -3.29,
+            "angle": 144.5,
+            "waist": -0.32,
+            "torso": -0.564
+          }
+        ],
+        "maxAngularStep": 16.08
+      },
+      {
+        "trial": {
+          "move": "R2",
+          "free": true,
+          "start": 0.225,
+          "to": 1.35
+        },
+        "events": [
+          {
+            "t": 0.7167,
+            "arm": 0,
+            "kind": "jab",
+            "gap": -3.26,
+            "angle": 145,
+            "waist": -0.32,
+            "torso": -0.567
+          },
+          {
+            "t": 1.025,
+            "arm": 1,
+            "kind": "cross",
+            "gap": -3.32,
+            "angle": 149.6,
+            "waist": 0.276,
+            "torso": 0.442
+          }
+        ],
+        "maxAngularStep": 18.22
+      },
+      {
+        "trial": {
+          "move": "R3",
+          "free": true,
+          "start": 0.225,
+          "to": 1.35
+        },
+        "events": [
+          {
+            "t": 0.775,
+            "arm": 0,
+            "kind": "hook",
+            "gap": -4.63,
+            "angle": 92.3,
+            "waist": -0.532,
+            "torso": -0.62
+          }
+        ],
+        "maxAngularStep": 22.3
+      },
+      {
+        "trial": {
+          "move": "R4",
+          "free": true,
+          "start": 0.225,
+          "to": 1.35
+        },
+        "events": [
+          {
+            "t": 0.675,
+            "arm": 1,
+            "kind": "upper",
+            "gap": -3.67,
+            "angle": 96.5,
+            "waist": 0.272,
+            "torso": 0.312
+          }
+        ],
+        "maxAngularStep": 10.32
+      },
+      {
+        "trial": {
+          "move": "L1",
+          "start": 0.72,
+          "to": 1.57
+        },
+        "events": [],
+        "maxAngularStep": 7.05
+      },
+      {
+        "trial": {
+          "move": "L2",
+          "start": 0.72,
+          "to": 1.57
+        },
+        "events": [],
+        "maxAngularStep": 7.05
+      },
+      {
+        "trial": {
+          "move": "L3",
+          "start": 0.72,
+          "to": 1.57
+        },
+        "events": [],
+        "maxAngularStep": 21.83
+      },
+      {
+        "trial": {
+          "move": "L4",
+          "start": 0.72,
+          "to": 1.57
+        },
+        "events": [],
+        "maxAngularStep": 21.74
+      }
+    ]
+  },
+  "rounds": {
+    "sessions": 5,
+    "rounds": 15,
+    "timed": [
+      {
+        "left": 174,
+        "right": 0,
+        "clean": 58,
+        "hits": 58,
+        "taken": 0,
+        "thrown": 58,
+        "defense": 0,
+        "miss": 0,
+        "counters": 58,
+        "tries": 58,
+        "exchanges": 58,
+        "combo": 58,
+        "best": 58
+      },
+      {
+        "left": 180,
+        "right": 0,
+        "clean": 60,
+        "hits": 60,
+        "taken": 0,
+        "thrown": 60,
+        "defense": 0,
+        "miss": 0,
+        "counters": 60,
+        "tries": 60,
+        "exchanges": 60,
+        "combo": 60,
+        "best": 60
+      },
+      {
+        "left": 192,
+        "right": 0,
+        "clean": 64,
+        "hits": 64,
+        "taken": 0,
+        "thrown": 64,
+        "defense": 0,
+        "miss": 0,
+        "counters": 64,
+        "tries": 64,
+        "exchanges": 64,
+        "combo": 64,
+        "best": 64
+      }
+    ],
+    "clearanceMm": [
+      5.83,
+      7.69
+    ]
+  },
+  "browser": {
+    "offlineChecks": [
+      [
+        "두 선수 재질·골격 로드",
+        true
+      ],
+      [
+        "메시 기반 장갑 충돌 데이터",
+        true
+      ],
+      [
+        "단일 HTML 로컬 부팅",
+        true
+      ],
+      [
+        "원본 SHA-256 고정",
+        true
+      ],
+      [
+        "링 한 번 터치가 기본",
+        true
+      ],
+      [
+        "오프라인 한 번 눌러 슬립과 카운터",
+        true
+      ],
+      [
+        "기존 수련장 진입",
+        true
+      ],
+      [
+        "내장 영상 · 15초 5개 구간",
+        true
+      ],
+      [
+        "내장 MP4와 단독 MP4 동일",
+        true
+      ],
+      [
+        "영상 재생 속도 1",
+        true
+      ],
+      [
+        "영상 재생 속도 0.75",
+        true
+      ],
+      [
+        "영상 재생 속도 0.5",
+        true
+      ],
+      [
+        "영상 재생 속도 0.25",
+        true
+      ],
+      [
+        "시범 시점 1",
+        true
+      ],
+      [
+        "시범 시점 2",
+        true
+      ],
+      [
+        "시범 시점 3",
+        true
+      ],
+      [
+        "시범 시점 4",
+        true
+      ],
+      [
+        "시범 시점 5",
+        true
+      ],
+      [
+        "마지막 3초 시점 반복",
+        true
+      ],
+      [
+        "전체 재생으로 복귀",
+        true
+      ],
+      [
+        "기존 15초 도전과 입력 버튼 3개",
+        true
+      ],
+      [
+        "15초 5회 도전 성공과 재시도",
+        true
+      ],
+      [
+        "재시도 일시정지",
+        true
+      ],
+      [
+        "일시정지 해제",
+        true
+      ],
+      [
+        "훈련 카메라 side",
+        true
+      ],
+      [
+        "훈련 카메라 close",
+        true
+      ],
+      [
+        "훈련 카메라 eye",
+        true
+      ],
+      [
+        "12개 기본·응용과 조합 8개, 전체·무작위",
+        true
+      ],
+      [
+        "원투 두 번째 공격 자동 전환",
+        true
+      ],
+      [
+        "자유 연습 풀백 판정",
+        true
+      ],
+      [
+        "분석 이동 guard",
+        true
+      ],
+      [
+        "분석 이동 inc",
+        true
+      ],
+      [
+        "분석 이동 reach",
+        true
+      ],
+      [
+        "분석 이동 prev",
+        true
+      ],
+      [
+        "분석 이동 return",
+        true
+      ],
+      [
+        "프레임 순환 재생 후 정지",
+        true
+      ],
+      [
+        "분석 시점 6개와 근육·관절 표시",
+        true
+      ],
+      [
+        "독립 실행 장면 복원",
+        true
+      ],
+      [
+        "PNG 다운로드",
+        true
+      ],
+      [
+        "3라운드 직접 회피와 일시정지",
+        true
+      ],
+      [
+        "라운드 시계 이어가기",
+        true
+      ],
+      [
+        "연속 회피 대화",
+        true
+      ],
+      [
+        "입력하지 않은 경우 재연습 안내",
+        true
+      ],
+      [
+        "바로가기 #studio",
+        true
+      ],
+      [
+        "바로가기 #replay",
+        true
+      ],
+      [
+        "바로가기 #ring",
+        true
+      ],
+      [
+        "바로가기 #touch",
+        true
+      ],
+      [
+        "바로가기 #coach",
+        true
+      ],
+      [
+        "바로가기 #counter",
+        true
+      ],
+      [
+        "바로가기 #study",
+        true
+      ],
+      [
+        "전체 전환 전후 WebGL 유지",
+        true
+      ],
+      [
+        "390px 터치 수업 응답·실습",
+        true
+      ],
+      [
+        "390px 실제 브라우저 터치 이벤트",
+        true
+      ],
+      [
+        "다섯 화면 크기와 여섯 메뉴의 버튼 가로 맞춤",
+        true
+      ],
+      [
+        "외부 인터넷 요청 없음",
+        true
+      ],
+      [
+        "브라우저 실행 오류 없음",
+        true
+      ]
+    ],
+    "sizes": 37,
+    "legacyChecks": 40,
+    "errors": 0
+  },
+  "performance": [
+    {
+      "stage": "편집 후",
+      "measurements": [
+        {
+          "w": 1280,
+          "h": 720,
+          "fps": 59.81,
+          "meanMs": 16.72,
+          "p95": 16.9,
+          "p99": 17,
+          "worst": 33.2,
+          "idle": 0,
+          "firstTapMs": 463.5,
+          "deviceWaitMs": 397.5,
+          "firstPoseT": 0.861,
+          "contact": 2,
+          "hurt": 0,
+          "slow": 56,
+          "webAudio": "running",
+          "mb": 50.2,
+          "ok": true
+        },
+        {
+          "w": 390,
+          "h": 844,
+          "fps": 59.62,
+          "meanMs": 16.77,
+          "p95": 16.9,
+          "p99": 17.1,
+          "worst": 33.4,
+          "idle": 0,
+          "firstTapMs": 74,
+          "deviceWaitMs": 0,
+          "firstPoseT": 0.861,
+          "contact": 2,
+          "hurt": 0,
+          "slow": 56,
+          "webAudio": "running",
+          "mb": 57.3,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "stage": "재검증",
+      "measurements": [
+        {
+          "w": 1280,
+          "h": 720,
+          "fps": 59.42,
+          "meanMs": 16.83,
+          "p95": 16.9,
+          "p99": 17.3,
+          "worst": 33.3,
+          "idle": 0,
+          "firstTapMs": 50.9,
+          "deviceWaitMs": 0,
+          "firstPoseT": 0.836,
+          "contact": 2,
+          "hurt": 0,
+          "slow": 54,
+          "webAudio": "running",
+          "mb": 51.9,
+          "ok": true
+        },
+        {
+          "w": 390,
+          "h": 844,
+          "fps": 59.81,
+          "meanMs": 16.72,
+          "p95": 16.9,
+          "p99": 17.3,
+          "worst": 33.3,
+          "idle": 0,
+          "firstTapMs": 44.8,
+          "deviceWaitMs": 0,
+          "firstPoseT": 0.8277,
+          "contact": 2,
+          "hurt": 0,
+          "slow": 56,
+          "webAudio": "running",
+          "mb": 52.7,
+          "ok": true
+        }
+      ]
+    }
+  ],
+  "videos": [
+    {
+      "file": "Punch3D_v09.mp4",
+      "frames": 720,
+      "seconds": 12,
+      "size": [
+        1280,
+        720
+      ],
+      "fps": 60,
+      "aac": true,
+      "h264": true,
+      "sha": "75372994d3d1c6c2a02db4dd7ed0af7a8f3879ea99fde5e9b2c5f85ec2d65cc2",
+      "black": false,
+      "stuck": false,
+      "maximumSampleDifference": 3.131
+    },
+    {
+      "file": "Punch3D_v09_mobile.mp4",
+      "frames": 540,
+      "seconds": 9,
+      "size": [
+        540,
+        960
+      ],
+      "fps": 60,
+      "aac": true,
+      "h264": true,
+      "sha": "8ae44d7228fd89fcc14b8b9e8a9440e9cc147979b334f33b5aa268a0a3f9ce24",
+      "black": false,
+      "stuck": false,
+      "maximumSampleDifference": 3.887
+    },
+    {
+      "file": "Punch3D_v09_Reaction.mp4",
+      "frames": 480,
+      "seconds": 16,
+      "size": [
+        1280,
+        720
+      ],
+      "fps": 30,
+      "aac": true,
+      "h264": true,
+      "sha": "c12d91b3f770096e0afdfa022202b08f0d944537e97f769d55699743d3d7e157",
+      "black": false,
+      "stuck": false,
+      "maximumSampleDifference": 3.323
+    }
+  ],
+  "images": [
+    [
+      "Punch3D_v09_Compare.png",
+      1920,
+      1524,
+      "fb8ccc0ee84fc8678ab201163955e1e46577dba840a26677ead149fd875f1998"
+    ],
+    [
+      "Punch3D_v09_Controls.png",
+      1920,
+      1130,
+      "b44318f9272a08def4155a54f5ffe1728630b67bc546d84f31deb7c7963b5d60"
+    ],
+    [
+      "Punch3D_v09_Reaction_Front.jpg",
+      2352,
+      2912,
+      "5d13a2c27b4aca5f31ff13ec9949445ab98997f0741ddf4f5f2ae36944b51403"
+    ],
+    [
+      "Punch3D_v09_Reaction_Side.jpg",
+      2352,
+      2912,
+      "5b51ad010e667d60cdc1d595ec76ce3927cf198a3e05b61676721b700e28dab4"
+    ],
+    [
+      "Punch3D_v09_Reaction_Oblique.jpg",
+      2352,
+      2912,
+      "4124660e8c7eba0bd61974e845d01e172c49e6457559462883ec6caa025a5127"
+    ]
+  ]
+}
